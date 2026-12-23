@@ -1,0 +1,5969 @@
+[
+ {
+  "id": "moves/arrow-shot",
+  "group": "招式",
+  "label": "射箭",
+  "feature": "射箭",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Arrow shot",
+  "duration": 1.9,
+  "loop": false,
+  "tags": [
+   "move",
+   "bow",
+   "arrow",
+   "projectile",
+   "ranged",
+   "one-shot"
+  ],
+  "size": [
+   300,
+   74
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/dash-strike",
+  "group": "招式",
+  "label": "突进斩",
+  "feature": "突进斩",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Dash strike",
+  "duration": 2.3,
+  "loop": false,
+  "tags": [
+   "move",
+   "melee",
+   "sword",
+   "dash",
+   "crit",
+   "one-shot"
+  ],
+  "size": [
+   372,
+   156
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/earth-stomp",
+  "group": "招式",
+  "label": "震地踏步",
+  "feature": "踏地",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Earth stomp",
+  "duration": 3.46,
+  "loop": false,
+  "tags": [
+   "move",
+   "earth",
+   "spell",
+   "stomp",
+   "one-shot"
+  ],
+  "size": [
+   290,
+   142
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/fireball-throw",
+  "group": "招式",
+  "label": "投掷火球",
+  "feature": "投火球",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Fireball throw",
+  "duration": 6.8100000000000005,
+  "loop": false,
+  "tags": [
+   "move",
+   "fire",
+   "spell",
+   "projectile",
+   "explosion",
+   "one-shot"
+  ],
+  "size": [
+   356,
+   244
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/ground-pound",
+  "group": "招式",
+  "label": "重拳砸地",
+  "feature": "砸地",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Ground pound",
+  "duration": 3.8200000000000003,
+  "loop": false,
+  "tags": [
+   "move",
+   "impact",
+   "jump",
+   "landing",
+   "shockwave",
+   "one-shot"
+  ],
+  "size": [
+   304,
+   204
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/holy-smite",
+  "group": "招式",
+  "label": "圣光裁决",
+  "feature": "圣击",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Holy smite",
+  "duration": 2.8,
+  "loop": false,
+  "tags": [
+   "move",
+   "holy",
+   "spell",
+   "strike",
+   "one-shot"
+  ],
+  "size": [
+   252,
+   182
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/ice-lance-throw",
+  "group": "招式",
+  "label": "投掷冰枪",
+  "feature": "投冰枪",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Ice lance throw",
+  "duration": 4.34,
+  "loop": false,
+  "tags": [
+   "move",
+   "ice",
+   "spell",
+   "projectile",
+   "one-shot"
+  ],
+  "size": [
+   310,
+   136
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/lightning-call",
+  "group": "招式",
+  "label": "召雷",
+  "feature": "召雷",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Lightning call",
+  "duration": 3,
+  "loop": false,
+  "tags": [
+   "move",
+   "lightning",
+   "spell",
+   "strike",
+   "one-shot"
+  ],
+  "size": [
+   290,
+   266
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/meteor-call",
+  "group": "招式",
+  "label": "召唤陨石",
+  "feature": "召陨石",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Meteor call",
+  "duration": 6.43,
+  "loop": false,
+  "tags": [
+   "move",
+   "fire",
+   "spell",
+   "meteor",
+   "ultimate",
+   "one-shot"
+  ],
+  "size": [
+   380,
+   240
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/pistol-shots",
+  "group": "招式",
+  "label": "手枪连射",
+  "feature": "手枪连射",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Pistol shots",
+  "duration": 2.6,
+  "loop": false,
+  "tags": [
+   "move",
+   "gun",
+   "pistol",
+   "projectile",
+   "ranged",
+   "one-shot"
+  ],
+  "size": [
+   378,
+   76
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/rocket-launcher",
+  "group": "招式",
+  "label": "发射火箭弹",
+  "feature": "火箭筒",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Rocket launcher",
+  "duration": 6.5600000000000005,
+  "loop": false,
+  "tags": [
+   "move",
+   "gun",
+   "rocket",
+   "projectile",
+   "explosion",
+   "one-shot"
+  ],
+  "size": [
+   480,
+   244
+  ],
+  "actor": 2
+ },
+ {
+  "id": "moves/sword-combo",
+  "group": "招式",
+  "label": "连环剑击",
+  "feature": "连斩",
+  "status": "待组合适配",
+  "ready": false,
+  "name": "Sword combo",
+  "duration": 2.975,
+  "loop": false,
+  "tags": [
+   "move",
+   "melee",
+   "sword",
+   "combo",
+   "one-shot"
+  ],
+  "size": [
+   264,
+   150
+  ],
+  "actor": 2
+ },
+ {
+  "id": "fire/brazier",
+  "group": "火焰",
+  "label": "火盆",
+  "feature": "火盆与炭床",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Brazier",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "fire",
+   "brazier",
+   "prop",
+   "light",
+   "sparks",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   112,
+   148
+  ]
+ },
+ {
+  "id": "fire/campfire",
+  "group": "火焰",
+  "label": "篝火",
+  "feature": "篝火与余烬",
+  "status": "已支持",
+  "ready": true,
+  "name": "Campfire",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "fire",
+   "campfire",
+   "prop",
+   "light",
+   "smoke",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "fire/candle",
+  "group": "火焰",
+  "label": "烛火",
+  "feature": "烛芯和蜡身",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Candle",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "fire",
+   "candle",
+   "prop",
+   "light",
+   "calm",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   56,
+   76
+  ]
+ },
+ {
+  "id": "fire/fire-breath",
+  "group": "火焰",
+  "label": "火焰吐息",
+  "feature": "扇形火舌",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Fire breath",
+  "duration": 1.5,
+  "loop": true,
+  "tags": [
+   "fire",
+   "breath",
+   "dragon",
+   "stream",
+   "cone",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   160,
+   116
+  ]
+ },
+ {
+  "id": "fire/fire-ring",
+  "group": "火焰",
+  "label": "火环",
+  "feature": "环形发射位置",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Fire ring",
+  "duration": 3.9,
+  "loop": false,
+  "tags": [
+   "fire",
+   "ring",
+   "nova",
+   "aoe",
+   "spell",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   224,
+   128
+  ],
+  "actor": 2
+ },
+ {
+  "id": "fire/fire-tornado",
+  "group": "火焰",
+  "label": "火龙卷",
+  "feature": "旋涡主轴",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Fire tornado",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "fire",
+   "tornado",
+   "vortex",
+   "spell",
+   "aoe",
+   "loop"
+  ],
+  "size": [
+   120,
+   152
+  ]
+ },
+ {
+  "id": "fire/fireball",
+  "group": "火焰",
+  "label": "火球",
+  "feature": "球芯及火尾",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Fireball",
+  "duration": 1.2,
+  "loop": true,
+  "tags": [
+   "fire",
+   "fireball",
+   "projectile",
+   "magic",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   136,
+   56
+  ]
+ },
+ {
+  "id": "fire/flame-pillar",
+  "group": "火焰",
+  "label": "烈焰柱",
+  "feature": "喷发柱与地裂",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Flame pillar",
+  "duration": 5,
+  "loop": false,
+  "tags": [
+   "fire",
+   "pillar",
+   "eruption",
+   "spell",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   184,
+   256
+  ]
+ },
+ {
+  "id": "fire/flamethrower",
+  "group": "火焰",
+  "label": "喷火器",
+  "feature": "喷流扩散",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Flamethrower",
+  "duration": 1.6,
+  "loop": true,
+  "tags": [
+   "fire",
+   "flamethrower",
+   "stream",
+   "weapon",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   184,
+   104
+  ]
+ },
+ {
+  "id": "fire/meteor",
+  "group": "火焰",
+  "label": "火陨石",
+  "feature": "陨石岩体及燃烧尾流",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Meteor",
+  "duration": 5,
+  "loop": false,
+  "tags": [
+   "fire",
+   "meteor",
+   "impact",
+   "explosion",
+   "spell",
+   "debris",
+   "one-shot"
+  ],
+  "size": [
+   272,
+   232
+  ]
+ },
+ {
+  "id": "fire/spirit-flame",
+  "group": "火焰",
+  "label": "灵火",
+  "feature": "灵火外形",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Spirit flame",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "fire",
+   "spirit",
+   "ghost",
+   "magic",
+   "cold",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   80,
+   124
+  ]
+ },
+ {
+  "id": "fire/torch",
+  "group": "火焰",
+  "label": "火把",
+  "feature": "壁挂火炬铁架与燃烧层",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Torch",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "fire",
+   "torch",
+   "prop",
+   "light",
+   "wall",
+   "dungeon",
+   "loop"
+  ],
+  "size": [
+   72,
+   120
+  ]
+ },
+ {
+  "id": "explosions/barrel-explosion",
+  "group": "爆炸",
+  "label": "油桶爆炸",
+  "feature": "桶体破片与二次爆燃",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Barrel explosion",
+  "duration": 5.2,
+  "loop": false,
+  "tags": [
+   "explosion",
+   "barrel",
+   "fire",
+   "smoke",
+   "debris",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   300,
+   240
+  ]
+ },
+ {
+  "id": "explosions/big-explosion",
+  "group": "爆炸",
+  "label": "大爆炸",
+  "feature": "多段爆炸与烟柱",
+  "status": "已支持",
+  "ready": true,
+  "name": "Big explosion",
+  "duration": 7.2,
+  "loop": false,
+  "tags": [
+   "explosion",
+   "fire",
+   "smoke",
+   "debris",
+   "mushroom",
+   "big",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   360,
+   300
+  ]
+ },
+ {
+  "id": "explosions/cartoon-pow",
+  "group": "爆炸",
+  "label": "漫画爆破",
+  "feature": "漫画字形与爆炸轮廓",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Cartoon POW",
+  "duration": 1.05,
+  "loop": false,
+  "tags": [
+   "cartoon",
+   "comic",
+   "pow",
+   "hit",
+   "impact",
+   "text",
+   "one-shot"
+  ],
+  "size": [
+   184,
+   144
+  ]
+ },
+ {
+  "id": "explosions/dirt-explosion",
+  "group": "爆炸",
+  "label": "泥土炸裂",
+  "feature": "泥土喷发与坑沿",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Dirt explosion",
+  "duration": 3.6,
+  "loop": false,
+  "tags": [
+   "explosion",
+   "dirt",
+   "earth",
+   "dust",
+   "debris",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   260,
+   240
+  ]
+ },
+ {
+  "id": "explosions/firework-burst",
+  "group": "爆炸",
+  "label": "烟花绽放",
+  "feature": "烟花放射粒子",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Firework burst",
+  "duration": 3.6,
+  "loop": false,
+  "tags": [
+   "firework",
+   "celebration",
+   "sparkle",
+   "sky",
+   "burst",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   248
+  ]
+ },
+ {
+  "id": "explosions/firework-rocket",
+  "group": "爆炸",
+  "label": "升空烟花",
+  "feature": "升空尾迹与绽放",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Firework rocket",
+  "duration": 3.8,
+  "loop": false,
+  "tags": [
+   "firework",
+   "rocket",
+   "celebration",
+   "sparkle",
+   "sky",
+   "one-shot"
+  ],
+  "size": [
+   300,
+   300
+  ]
+ },
+ {
+  "id": "explosions/grenade",
+  "group": "爆炸",
+  "label": "手榴弹",
+  "feature": "手雷破片与烟火",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Grenade",
+  "duration": 4.2,
+  "loop": false,
+  "tags": [
+   "explosion",
+   "grenade",
+   "shrapnel",
+   "fire",
+   "smoke",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   300,
+   200
+  ]
+ },
+ {
+  "id": "explosions/implosion",
+  "group": "爆炸",
+  "label": "内爆",
+  "feature": "内爆收束",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Implosion",
+  "duration": 1.65,
+  "loop": false,
+  "tags": [
+   "implosion",
+   "energy",
+   "magic",
+   "collapse",
+   "pop",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   184
+  ]
+ },
+ {
+  "id": "explosions/nuke",
+  "group": "爆炸",
+  "label": "核爆",
+  "feature": "核爆冠层及冲击波",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Nuke",
+  "duration": 9,
+  "loop": false,
+  "tags": [
+   "explosion",
+   "nuke",
+   "mushroom",
+   "cloud",
+   "big",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   400,
+   320
+  ]
+ },
+ {
+  "id": "explosions/plasma-explosion",
+  "group": "爆炸",
+  "label": "等离子爆炸",
+  "feature": "等离子膨胀壳",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Plasma explosion",
+  "duration": 1.7,
+  "loop": false,
+  "tags": [
+   "explosion",
+   "plasma",
+   "energy",
+   "electric",
+   "magic",
+   "sci-fi",
+   "one-shot"
+  ],
+  "size": [
+   224,
+   200
+  ]
+ },
+ {
+  "id": "explosions/small-explosion",
+  "group": "爆炸",
+  "label": "小爆炸",
+  "feature": "小爆炸独立焦痕及碎石",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Explosion",
+  "duration": 5.4,
+  "loop": false,
+  "tags": [
+   "explosion",
+   "fire",
+   "smoke",
+   "debris",
+   "impact",
+   "one-shot"
+  ],
+  "size": [
+   300,
+   240
+  ]
+ },
+ {
+  "id": "explosions/smoke-bomb",
+  "group": "爆炸",
+  "label": "烟雾弹",
+  "feature": "烟雾弹烟团",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Smoke bomb",
+  "duration": 5,
+  "loop": false,
+  "tags": [
+   "smoke",
+   "smoke-bomb",
+   "ninja",
+   "vanish",
+   "escape",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   260,
+   176
+  ]
+ },
+ {
+  "id": "water/bubbles",
+  "group": "水流",
+  "label": "气泡",
+  "feature": "泡膜反光",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Bubbles",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "water",
+   "bubbles",
+   "underwater",
+   "vent",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   104,
+   112
+  ]
+ },
+ {
+  "id": "water/drip",
+  "group": "水流",
+  "label": "滴水",
+  "feature": "滴落及涟漪",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Drip",
+  "duration": 1.6,
+  "loop": true,
+  "tags": [
+   "water",
+   "drip",
+   "drop",
+   "puddle",
+   "cave",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   72,
+   88
+  ]
+ },
+ {
+  "id": "water/fountain",
+  "group": "水流",
+  "label": "喷泉",
+  "feature": "喷泉抛物线",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Fountain",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "water",
+   "fountain",
+   "jet",
+   "basin",
+   "prop",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   120,
+   104
+  ]
+ },
+ {
+  "id": "water/geyser",
+  "group": "水流",
+  "label": "间歇泉",
+  "feature": "间歇泉水柱",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Geyser",
+  "duration": 5,
+  "loop": false,
+  "tags": [
+   "water",
+   "geyser",
+   "eruption",
+   "steam",
+   "column",
+   "nature",
+   "one-shot"
+  ],
+  "size": [
+   184,
+   168
+  ]
+ },
+ {
+  "id": "water/rain-splash",
+  "group": "水流",
+  "label": "雨滴溅水",
+  "feature": "溅滴与水圈",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Rain splash",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "water",
+   "rain",
+   "splash",
+   "puddle",
+   "close-up",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   176,
+   80
+  ],
+  "hook": "ring"
+ },
+ {
+  "id": "water/ripples",
+  "group": "水流",
+  "label": "水波涟漪",
+  "feature": "同心波纹",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Ripples",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "water",
+   "ripples",
+   "rings",
+   "surface",
+   "pond",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   136,
+   52
+  ],
+  "hook": "ring"
+ },
+ {
+  "id": "water/splash",
+  "group": "水流",
+  "label": "水花飞溅",
+  "feature": "泼水片与水珠",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Splash",
+  "duration": 2.5,
+  "loop": false,
+  "tags": [
+   "water",
+   "splash",
+   "impact",
+   "drop",
+   "liquid",
+   "one-shot"
+  ],
+  "size": [
+   176,
+   100
+  ]
+ },
+ {
+  "id": "water/water-jet",
+  "group": "水流",
+  "label": "高压水柱",
+  "feature": "高速水线",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Water jet",
+  "duration": 1,
+  "loop": true,
+  "tags": [
+   "water",
+   "jet",
+   "stream",
+   "hose",
+   "spray",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   188,
+   80
+  ]
+ },
+ {
+  "id": "water/water-orb",
+  "group": "水流",
+  "label": "水球",
+  "feature": "折射水球与内部流场",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Water orb",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "water",
+   "orb",
+   "sphere",
+   "magic",
+   "float",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   100,
+   108
+  ]
+ },
+ {
+  "id": "water/waterfall",
+  "group": "水流",
+  "label": "瀑布",
+  "feature": "瀑布水帘和岩壁",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Waterfall",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "water",
+   "waterfall",
+   "cascade",
+   "foam",
+   "mist",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   144,
+   136
+  ]
+ },
+ {
+  "id": "water/wave-crash",
+  "group": "水流",
+  "label": "浪花拍岸",
+  "feature": "卷浪断面与泡沫",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Wave crash",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "water",
+   "wave",
+   "crash",
+   "surf",
+   "foam",
+   "spray",
+   "one-shot"
+  ],
+  "size": [
+   224,
+   104
+  ]
+ },
+ {
+  "id": "water/whirlpool",
+  "group": "水流",
+  "label": "漩涡",
+  "feature": "漩涡深度及旋流",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Whirlpool",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "water",
+   "whirlpool",
+   "vortex",
+   "maelstrom",
+   "swirl",
+   "top-down",
+   "loop"
+  ],
+  "size": [
+   128,
+   84
+  ]
+ },
+ {
+  "id": "ice/blizzard-vortex",
+  "group": "冰霜",
+  "label": "暴雪涡旋",
+  "feature": "暴雪涡流",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Blizzard vortex",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "ice",
+   "snow",
+   "blizzard",
+   "tornado",
+   "vortex",
+   "wind",
+   "loop"
+  ],
+  "size": [
+   128,
+   116
+  ]
+ },
+ {
+  "id": "ice/freeze",
+  "group": "冰霜",
+  "label": "冰封",
+  "feature": "贴体冰壳与碎裂",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Freeze",
+  "duration": 4,
+  "loop": false,
+  "tags": [
+   "ice",
+   "freeze",
+   "frozen",
+   "status",
+   "crowd-control",
+   "one-shot"
+  ],
+  "size": [
+   176,
+   128
+  ],
+  "actor": 2
+ },
+ {
+  "id": "ice/frost-breath",
+  "group": "冰霜",
+  "label": "寒冰吐息",
+  "feature": "冰息锥体",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Frost breath",
+  "duration": 1.2,
+  "loop": true,
+  "tags": [
+   "ice",
+   "breath",
+   "frost",
+   "cone",
+   "wind",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   184,
+   104
+  ]
+ },
+ {
+  "id": "ice/frost-nova",
+  "group": "冰霜",
+  "label": "冰霜新星",
+  "feature": "霜线推进及独立雪花",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Frost nova",
+  "duration": 3.4,
+  "loop": false,
+  "tags": [
+   "ice",
+   "nova",
+   "aoe",
+   "frost",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   288,
+   192
+  ],
+  "actor": 2
+ },
+ {
+  "id": "ice/ice-crystal",
+  "group": "冰霜",
+  "label": "冰晶",
+  "feature": "晶体切面",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Ice crystal",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "ice",
+   "crystal",
+   "gem",
+   "pickup",
+   "float",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   96,
+   100
+  ]
+ },
+ {
+  "id": "ice/ice-lance",
+  "group": "冰霜",
+  "label": "冰枪",
+  "feature": "冰枪刃面",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Ice lance",
+  "duration": 0.8,
+  "loop": true,
+  "tags": [
+   "ice",
+   "lance",
+   "spear",
+   "projectile",
+   "directional",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   176,
+   64
+  ]
+ },
+ {
+  "id": "ice/ice-shatter",
+  "group": "冰霜",
+  "label": "冰块碎裂",
+  "feature": "碎冰片及裂纹",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Ice shatter",
+  "duration": 2.8,
+  "loop": false,
+  "tags": [
+   "ice",
+   "shatter",
+   "break",
+   "destroy",
+   "impact",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   224,
+   112
+  ]
+ },
+ {
+  "id": "ice/ice-spikes",
+  "group": "冰霜",
+  "label": "地面冰刺",
+  "feature": "冰刺生长",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Ice spikes",
+  "duration": 3,
+  "loop": false,
+  "tags": [
+   "ice",
+   "spikes",
+   "ground",
+   "wave",
+   "directional",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   264,
+   112
+  ]
+ },
+ {
+  "id": "ice/icicle-fall",
+  "group": "冰霜",
+  "label": "冰锥坠落",
+  "feature": "坠冰碎片",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Icicle fall",
+  "duration": 2.6,
+  "loop": false,
+  "tags": [
+   "ice",
+   "icicle",
+   "fall",
+   "trap",
+   "shatter",
+   "one-shot"
+  ],
+  "size": [
+   152,
+   120
+  ]
+ },
+ {
+  "id": "ice/snowflake-burst",
+  "group": "冰霜",
+  "label": "雪花爆散",
+  "feature": "雪花分枝",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Snowflake burst",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "ice",
+   "snow",
+   "snowflake",
+   "burst",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   140,
+   120
+  ]
+ },
+ {
+  "id": "lightning/ball-lightning",
+  "group": "雷电",
+  "label": "球状闪电",
+  "feature": "球形电弧",
+  "status": "已支持",
+  "ready": true,
+  "name": "Ball lightning",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "lightning",
+   "electric",
+   "plasma",
+   "orb",
+   "wisp",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   136,
+   104
+  ],
+  "hook": "stroke"
+ },
+ {
+  "id": "lightning/chain-lightning",
+  "group": "雷电",
+  "label": "连锁闪电",
+  "feature": "连锁节点与地痕",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Chain lightning",
+  "duration": 1.8,
+  "loop": false,
+  "tags": [
+   "lightning",
+   "electric",
+   "chain",
+   "spell",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   248,
+   104
+  ],
+  "actor": 2
+ },
+ {
+  "id": "lightning/charge-up",
+  "group": "雷电",
+  "label": "电能蓄力",
+  "feature": "角色蓄电",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Charge up",
+  "duration": 2.7,
+  "loop": false,
+  "tags": [
+   "lightning",
+   "electric",
+   "charge",
+   "spell",
+   "power-up",
+   "actor",
+   "one-shot"
+  ],
+  "size": [
+   272,
+   184
+  ],
+  "actor": 2
+ },
+ {
+  "id": "lightning/electrified",
+  "group": "雷电",
+  "label": "通体带电",
+  "feature": "贴身爬电",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Electrified",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "lightning",
+   "electric",
+   "status",
+   "shock",
+   "stun",
+   "actor",
+   "loop"
+  ],
+  "size": [
+   108,
+   92
+  ],
+  "actor": 2
+ },
+ {
+  "id": "lightning/lightning-strike",
+  "group": "雷电",
+  "label": "落雷",
+  "feature": "落雷主干与分叉",
+  "status": "已支持",
+  "ready": true,
+  "name": "Lightning strike",
+  "duration": 3,
+  "loop": false,
+  "tags": [
+   "lightning",
+   "electric",
+   "strike",
+   "spell",
+   "target",
+   "impact",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   264
+  ]
+ },
+ {
+  "id": "lightning/plasma-ball",
+  "group": "雷电",
+  "label": "等离子球",
+  "feature": "玻璃球罩内部电丝及底座",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Plasma ball",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "lightning",
+   "electric",
+   "plasma",
+   "lamp",
+   "prop",
+   "loop"
+  ],
+  "size": [
+   112,
+   104
+  ]
+ },
+ {
+  "id": "lightning/spark-arc",
+  "group": "雷电",
+  "label": "火花电弧",
+  "feature": "双端电弧",
+  "status": "已支持",
+  "ready": true,
+  "name": "Spark arc",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "lightning",
+   "electric",
+   "arc",
+   "jacobs-ladder",
+   "machine",
+   "prop",
+   "loop"
+  ],
+  "size": [
+   124,
+   120
+  ],
+  "hook": "stroke"
+ },
+ {
+  "id": "lightning/storm-cloud",
+  "group": "雷电",
+  "label": "雷云",
+  "feature": "雷云轮廓与放电",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Storm cloud",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "lightning",
+   "storm",
+   "weather",
+   "cloud",
+   "rain",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   168,
+   176
+  ]
+ },
+ {
+  "id": "lightning/tesla-coil",
+  "group": "雷电",
+  "label": "特斯拉线圈",
+  "feature": "线圈装置和放电节点",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Tesla coil",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "lightning",
+   "electric",
+   "tesla",
+   "machine",
+   "prop",
+   "loop"
+  ],
+  "size": [
+   224,
+   136
+  ]
+ },
+ {
+  "id": "lightning/thunderclap",
+  "group": "雷电",
+  "label": "霹雳",
+  "feature": "雷击震荡波",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Thunderclap",
+  "duration": 1.9,
+  "loop": false,
+  "tags": [
+   "lightning",
+   "electric",
+   "nova",
+   "aoe",
+   "spell",
+   "shockwave",
+   "one-shot"
+  ],
+  "size": [
+   288,
+   156
+  ],
+  "actor": 2
+ },
+ {
+  "id": "lightning/zap-hit",
+  "group": "雷电",
+  "label": "电击命中",
+  "feature": "短促放电",
+  "status": "已支持",
+  "ready": true,
+  "name": "Zap hit",
+  "duration": 0.9,
+  "loop": false,
+  "tags": [
+   "lightning",
+   "electric",
+   "hit",
+   "impact",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   144,
+   112
+  ],
+  "hook": "stroke"
+ },
+ {
+  "id": "scifi/emp-blast",
+  "group": "科幻",
+  "label": "电磁脉冲",
+  "feature": "电磁脉冲环",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "EMP blast",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "scifi",
+   "emp",
+   "pulse",
+   "shockwave",
+   "electric",
+   "grenade",
+   "glitch",
+   "one-shot"
+  ],
+  "size": [
+   152,
+   116
+  ]
+ },
+ {
+  "id": "scifi/energy-core",
+  "group": "科幻",
+  "label": "能量核心",
+  "feature": "能量核心多层机械结构",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Energy core",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "reactor",
+   "core",
+   "power",
+   "plasma",
+   "machine",
+   "prop",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   112,
+   100
+  ]
+ },
+ {
+  "id": "scifi/force-field",
+  "group": "科幻",
+  "label": "力场护盾",
+  "feature": "力场表面与受击波",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Force field",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "shield",
+   "barrier",
+   "dome",
+   "hex",
+   "hit",
+   "defense",
+   "loop"
+  ],
+  "size": [
+   184,
+   104
+  ],
+  "actor": 2
+ },
+ {
+  "id": "scifi/glitch",
+  "group": "科幻",
+  "label": "信号故障",
+  "feature": "角色故障切片",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Glitch",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "glitch",
+   "digital",
+   "corrupt",
+   "hologram",
+   "status",
+   "loop"
+  ],
+  "size": [
+   88,
+   64
+  ],
+  "actor": 2
+ },
+ {
+  "id": "scifi/hologram",
+  "group": "科幻",
+  "label": "全息投影",
+  "feature": "全息投影扫描轮廓",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Hologram",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "hologram",
+   "projector",
+   "wireframe",
+   "display",
+   "glitch",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   112,
+   104
+  ]
+ },
+ {
+  "id": "scifi/jetpack",
+  "group": "科幻",
+  "label": "喷气背包",
+  "feature": "喷口与尾焰",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Jetpack",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "jetpack",
+   "thrust",
+   "rocket",
+   "fire",
+   "smoke",
+   "flight",
+   "loop"
+  ],
+  "size": [
+   96,
+   116
+  ]
+ },
+ {
+  "id": "scifi/laser-grid",
+  "group": "科幻",
+  "label": "激光网",
+  "feature": "激光网格",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Laser grid",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "laser",
+   "security",
+   "trap",
+   "hazard",
+   "beam",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   128,
+   84
+  ]
+ },
+ {
+  "id": "scifi/scanner",
+  "group": "科幻",
+  "label": "扫描仪",
+  "feature": "扫描条与遮罩",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Scanner",
+  "duration": 3.2,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "scan",
+   "target",
+   "hud",
+   "tech",
+   "status",
+   "ui",
+   "loop"
+  ],
+  "size": [
+   112,
+   78
+  ],
+  "actor": 2
+ },
+ {
+  "id": "scifi/teleporter-pad",
+  "group": "科幻",
+  "label": "传送台",
+  "feature": "传送台装置和圆盘",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Teleporter pad",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "teleporter",
+   "pad",
+   "portal",
+   "beam",
+   "spawn",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   96,
+   104
+  ]
+ },
+ {
+  "id": "scifi/tractor-beam",
+  "group": "科幻",
+  "label": "牵引光束",
+  "feature": "牵引束与悬浮物",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Tractor beam",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "scifi",
+   "beam",
+   "tractor",
+   "lift",
+   "abduct",
+   "debris",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   120,
+   132
+  ]
+ },
+ {
+  "id": "scifi/warp-in",
+  "group": "科幻",
+  "label": "跃迁进入",
+  "feature": "传入切片",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Warp in",
+  "duration": 3,
+  "loop": false,
+  "tags": [
+   "scifi",
+   "teleport",
+   "warp",
+   "beam",
+   "spawn",
+   "arrive",
+   "one-shot"
+  ],
+  "size": [
+   192,
+   168
+  ],
+  "actor": 2
+ },
+ {
+  "id": "scifi/warp-out",
+  "group": "科幻",
+  "label": "跃迁离开",
+  "feature": "传出重排",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Warp out",
+  "duration": 2.6,
+  "loop": false,
+  "tags": [
+   "scifi",
+   "teleport",
+   "warp",
+   "beam",
+   "despawn",
+   "leave",
+   "one-shot"
+  ],
+  "size": [
+   128,
+   168
+  ],
+  "actor": 2
+ },
+ {
+  "id": "melee/claw-swipe",
+  "group": "近战",
+  "label": "连环爪击",
+  "feature": "多道爪痕",
+  "status": "已支持",
+  "ready": true,
+  "name": "Claw swipe",
+  "duration": 0.9,
+  "loop": false,
+  "tags": [
+   "melee",
+   "claw",
+   "swipe",
+   "beast",
+   "scratch",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   128,
+   96
+  ],
+  "actor": 2,
+  "hook": "smear"
+ },
+ {
+  "id": "melee/dagger-flurry",
+  "group": "近战",
+  "label": "匕首乱舞",
+  "feature": "连续匕首弧",
+  "status": "已支持",
+  "ready": true,
+  "name": "Dagger flurry",
+  "duration": 0.95,
+  "loop": false,
+  "tags": [
+   "melee",
+   "slash",
+   "dagger",
+   "combo",
+   "flurry",
+   "fast",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   148,
+   104
+  ],
+  "actor": 2,
+  "hook": "slash"
+ },
+ {
+  "id": "melee/double-slash",
+  "group": "近战",
+  "label": "交叉双斩",
+  "feature": "双斩弧",
+  "status": "已支持",
+  "ready": true,
+  "name": "Double slash",
+  "duration": 0.8,
+  "loop": false,
+  "tags": [
+   "melee",
+   "slash",
+   "combo",
+   "sword",
+   "cross",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   164,
+   108
+  ],
+  "actor": 2,
+  "hook": "slash"
+ },
+ {
+  "id": "melee/hammer-smash",
+  "group": "近战",
+  "label": "重锤猛砸",
+  "feature": "重锤弧及落地岩屑",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Hammer smash",
+  "duration": 2,
+  "loop": false,
+  "tags": [
+   "melee",
+   "smash",
+   "hammer",
+   "heavy",
+   "ground",
+   "shockwave",
+   "debris",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   112
+  ],
+  "actor": 2
+ },
+ {
+  "id": "melee/heavy-cleave",
+  "group": "近战",
+  "label": "重剑劈砍",
+  "feature": "重劈与裂地",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Heavy cleave",
+  "duration": 1.9,
+  "loop": false,
+  "tags": [
+   "melee",
+   "slash",
+   "cleave",
+   "axe",
+   "heavy",
+   "ground",
+   "fire",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   116
+  ],
+  "actor": 2
+ },
+ {
+  "id": "melee/scythe-reap",
+  "group": "近战",
+  "label": "镰刀收割",
+  "feature": "镰刀弧面",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Scythe reap",
+  "duration": 2.1,
+  "loop": false,
+  "tags": [
+   "melee",
+   "scythe",
+   "reap",
+   "dark",
+   "ghost",
+   "death",
+   "slash",
+   "combat",
+   "one-shot"
+  ],
+  "size": [
+   184,
+   116
+  ],
+  "actor": 2
+ },
+ {
+  "id": "melee/spear-sweep",
+  "group": "近战",
+  "label": "长枪横扫",
+  "feature": "枪扫轨迹",
+  "status": "已支持",
+  "ready": true,
+  "name": "Spear sweep",
+  "duration": 1.5,
+  "loop": false,
+  "tags": [
+   "melee",
+   "sweep",
+   "spear",
+   "polearm",
+   "low",
+   "aoe",
+   "ground",
+   "dust",
+   "combat",
+   "one-shot"
+  ],
+  "size": [
+   216,
+   84
+  ],
+  "actor": 2,
+  "hook": "slash"
+ },
+ {
+  "id": "melee/spin-slash",
+  "group": "近战",
+  "label": "旋风斩",
+  "feature": "回旋斩弧",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Spin slash",
+  "duration": 0.8,
+  "loop": false,
+  "tags": [
+   "melee",
+   "slash",
+   "spin",
+   "sword",
+   "aoe",
+   "combat",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   104
+  ],
+  "actor": 2
+ },
+ {
+  "id": "melee/sword-slash",
+  "group": "近战",
+  "label": "挥剑斩击",
+  "feature": "单剑月牙",
+  "status": "已支持",
+  "ready": true,
+  "name": "Sword slash",
+  "duration": 0.75,
+  "loop": false,
+  "tags": [
+   "melee",
+   "slash",
+   "sword",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   136,
+   104
+  ],
+  "actor": 2
+ },
+ {
+  "id": "melee/thrust",
+  "group": "近战",
+  "label": "直刺",
+  "feature": "直刺尖端",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Thrust",
+  "duration": 0.75,
+  "loop": false,
+  "tags": [
+   "melee",
+   "thrust",
+   "stab",
+   "spear",
+   "rapier",
+   "pierce",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   196,
+   76
+  ],
+  "actor": 2
+ },
+ {
+  "id": "melee/uppercut",
+  "group": "近战",
+  "label": "上勾拳",
+  "feature": "上挑弧及星芒",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Uppercut",
+  "duration": 0.85,
+  "loop": false,
+  "tags": [
+   "melee",
+   "uppercut",
+   "punch",
+   "rising",
+   "launcher",
+   "comic",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   132,
+   128
+  ],
+  "actor": 2
+ },
+ {
+  "id": "melee/whip-crack",
+  "group": "近战",
+  "label": "甩鞭",
+  "feature": "鞭身样条及末端爆点",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Whip crack",
+  "duration": 0.85,
+  "loop": false,
+  "tags": [
+   "melee",
+   "whip",
+   "crack",
+   "lash",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   192,
+   80
+  ],
+  "actor": 2
+ },
+ {
+  "id": "impacts/blunt-hit",
+  "group": "受击",
+  "label": "钝器命中",
+  "feature": "钝击碎屑",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Blunt hit",
+  "duration": 0.9,
+  "loop": false,
+  "tags": [
+   "impact",
+   "hit",
+   "blunt",
+   "punch",
+   "club",
+   "thump",
+   "dust",
+   "comic",
+   "one-shot"
+  ],
+  "size": [
+   128,
+   88
+  ]
+ },
+ {
+  "id": "impacts/bullet-impact",
+  "group": "受击",
+  "label": "子弹撞击",
+  "feature": "弹孔火星",
+  "status": "已支持",
+  "ready": true,
+  "name": "Bullet impact",
+  "duration": 1.4,
+  "loop": false,
+  "tags": [
+   "impact",
+   "bullet",
+   "gun",
+   "wall",
+   "sparks",
+   "debris",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   152,
+   100
+  ],
+  "hook": "spikes"
+ },
+ {
+  "id": "impacts/crit-hit",
+  "group": "受击",
+  "label": "暴击命中",
+  "feature": "暴击星芒",
+  "status": "已支持",
+  "ready": true,
+  "name": "Critical hit",
+  "duration": 0.9,
+  "loop": false,
+  "tags": [
+   "impact",
+   "hit",
+   "crit",
+   "critical",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   216,
+   136
+  ],
+  "hook": "spikes"
+ },
+ {
+  "id": "impacts/ground-slam",
+  "group": "受击",
+  "label": "砸地冲击",
+  "feature": "地面裂纹扩张",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Ground slam",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "impact",
+   "ground",
+   "slam",
+   "shockwave",
+   "quake",
+   "rocks",
+   "dust",
+   "one-shot"
+  ],
+  "size": [
+   288,
+   208
+  ]
+ },
+ {
+  "id": "impacts/heavy-landing",
+  "group": "受击",
+  "label": "重落地",
+  "feature": "着地尘圈",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Heavy landing",
+  "duration": 1.6,
+  "loop": false,
+  "tags": [
+   "impact",
+   "landing",
+   "ground",
+   "stomp",
+   "dust",
+   "rocks",
+   "actor",
+   "one-shot"
+  ],
+  "size": [
+   176,
+   80
+  ],
+  "actor": 2
+ },
+ {
+  "id": "impacts/hit-flash",
+  "group": "受击",
+  "label": "受击闪白",
+  "feature": "角色闪白",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Hit flash",
+  "duration": 0.5,
+  "loop": false,
+  "tags": [
+   "impact",
+   "hit",
+   "damage",
+   "hurt",
+   "flash",
+   "blink",
+   "actor",
+   "comic",
+   "one-shot"
+  ],
+  "size": [
+   80,
+   64
+  ],
+  "actor": 2
+ },
+ {
+  "id": "impacts/hit-spark",
+  "group": "受击",
+  "label": "命中火花",
+  "feature": "命中火星",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Hit spark",
+  "duration": 0.5,
+  "loop": false,
+  "tags": [
+   "impact",
+   "hit",
+   "spark",
+   "combat",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   136,
+   80
+  ]
+ },
+ {
+  "id": "impacts/impact-frame",
+  "group": "受击",
+  "label": "打击定格",
+  "feature": "全屏冲击构图",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Impact frame",
+  "duration": 0.3,
+  "loop": false,
+  "tags": [
+   "impact",
+   "hit",
+   "anime",
+   "manga",
+   "flash",
+   "speed-lines",
+   "screen",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "impacts/parry",
+  "group": "受击",
+  "label": "弹反",
+  "feature": "招架破环",
+  "status": "已支持",
+  "ready": true,
+  "name": "Parry",
+  "duration": 1,
+  "loop": false,
+  "tags": [
+   "impact",
+   "parry",
+   "block",
+   "clash",
+   "sword",
+   "metal",
+   "sparks",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   112
+  ],
+  "hook": "brokenRing"
+ },
+ {
+  "id": "impacts/ricochet",
+  "group": "受击",
+  "label": "跳弹",
+  "feature": "跳弹火花",
+  "status": "已支持",
+  "ready": true,
+  "name": "Ricochet",
+  "duration": 1.1,
+  "loop": false,
+  "tags": [
+   "impact",
+   "ricochet",
+   "bullet",
+   "tracer",
+   "sparks",
+   "ground",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   232,
+   84
+  ],
+  "hook": "spikes"
+ },
+ {
+  "id": "impacts/shield-block",
+  "group": "受击",
+  "label": "盾牌格挡",
+  "feature": "盾面碰撞",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Shield block",
+  "duration": 1.1,
+  "loop": false,
+  "tags": [
+   "impact",
+   "block",
+   "shield",
+   "barrier",
+   "energy",
+   "ripple",
+   "actor",
+   "one-shot"
+  ],
+  "size": [
+   148,
+   104
+  ],
+  "actor": 2
+ },
+ {
+  "id": "projectiles/arrow",
+  "group": "弹道",
+  "label": "箭矢",
+  "feature": "箭身造型",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Arrow",
+  "duration": 0.6,
+  "loop": true,
+  "tags": [
+   "projectile",
+   "arrow",
+   "bow",
+   "medieval",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   112,
+   32
+  ]
+ },
+ {
+  "id": "projectiles/bullet-tracer",
+  "group": "弹道",
+  "label": "曳光弹",
+  "feature": "曳光线",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Bullet tracer",
+  "duration": 0.6,
+  "loop": true,
+  "tags": [
+   "projectile",
+   "bullet",
+   "tracer",
+   "gun",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   200,
+   40
+  ]
+ },
+ {
+  "id": "projectiles/cannonball",
+  "group": "弹道",
+  "label": "炮弹",
+  "feature": "炮弹与膛口烟",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Cannon shot",
+  "duration": 3.8,
+  "loop": false,
+  "tags": [
+   "projectile",
+   "cannon",
+   "cannonball",
+   "smoke",
+   "flash",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   116
+  ]
+ },
+ {
+  "id": "projectiles/energy-disc",
+  "group": "弹道",
+  "label": "能量飞盘",
+  "feature": "能量盘拖尾",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Energy disc",
+  "duration": 0.5,
+  "loop": true,
+  "tags": [
+   "projectile",
+   "disc",
+   "saw",
+   "energy",
+   "sci-fi",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   120,
+   52
+  ]
+ },
+ {
+  "id": "projectiles/flare",
+  "group": "弹道",
+  "label": "信号弹",
+  "feature": "信号弹尾烟",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Signal flare",
+  "duration": 5,
+  "loop": false,
+  "tags": [
+   "projectile",
+   "flare",
+   "signal",
+   "fire",
+   "smoke",
+   "light",
+   "one-shot"
+  ],
+  "size": [
+   152,
+   232
+  ]
+ },
+ {
+  "id": "projectiles/homing-missile",
+  "group": "弹道",
+  "label": "追踪导弹",
+  "feature": "制导弹转向贴图",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Homing missile",
+  "duration": 3.8,
+  "loop": false,
+  "tags": [
+   "projectile",
+   "missile",
+   "rocket",
+   "homing",
+   "smoke",
+   "explosion",
+   "one-shot"
+  ],
+  "size": [
+   248,
+   140
+  ]
+ },
+ {
+  "id": "projectiles/laser-bolt",
+  "group": "弹道",
+  "label": "激光弹",
+  "feature": "激光束",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Laser bolt",
+  "duration": 0.5,
+  "loop": true,
+  "tags": [
+   "projectile",
+   "laser",
+   "energy",
+   "sci-fi",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   128,
+   32
+  ]
+ },
+ {
+  "id": "projectiles/magic-missile",
+  "group": "弹道",
+  "label": "魔法飞弹",
+  "feature": "魔法弹曲线",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Magic missile",
+  "duration": 1.9,
+  "loop": false,
+  "tags": [
+   "projectile",
+   "magic",
+   "arcane",
+   "missile",
+   "spell",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   112
+  ]
+ },
+ {
+  "id": "projectiles/muzzle-pistol",
+  "group": "弹道",
+  "label": "手枪枪火",
+  "feature": "手枪焰与抛壳",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Pistol shot",
+  "duration": 1.8,
+  "loop": false,
+  "tags": [
+   "projectile",
+   "muzzle",
+   "gun",
+   "pistol",
+   "flash",
+   "smoke",
+   "casing",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   96,
+   72
+  ],
+  "hook": "flash"
+ },
+ {
+  "id": "projectiles/muzzle-shotgun",
+  "group": "弹道",
+  "label": "霰弹枪火",
+  "feature": "霰弹枪焰",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Shotgun blast",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "projectile",
+   "muzzle",
+   "gun",
+   "shotgun",
+   "flash",
+   "smoke",
+   "casing",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   160,
+   88
+  ],
+  "hook": "flash"
+ },
+ {
+  "id": "projectiles/muzzle-smg",
+  "group": "弹道",
+  "label": "冲锋枪火",
+  "feature": "连射枪焰",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "SMG burst",
+  "duration": 1,
+  "loop": true,
+  "tags": [
+   "projectile",
+   "muzzle",
+   "gun",
+   "automatic",
+   "flash",
+   "smoke",
+   "casing",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   112,
+   72
+  ],
+  "hook": "flash"
+ },
+ {
+  "id": "projectiles/plasma-shot",
+  "group": "弹道",
+  "label": "等离子弹",
+  "feature": "等离子尾迹",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Plasma shot",
+  "duration": 0.8,
+  "loop": true,
+  "tags": [
+   "projectile",
+   "plasma",
+   "energy",
+   "sci-fi",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   144,
+   60
+  ]
+ },
+ {
+  "id": "projectiles/rocket",
+  "group": "弹道",
+  "label": "火箭弹",
+  "feature": "火箭弹体轮廓",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Rocket",
+  "duration": 1.2,
+  "loop": true,
+  "tags": [
+   "projectile",
+   "rocket",
+   "missile",
+   "smoke",
+   "fire",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   288,
+   76
+  ]
+ },
+ {
+  "id": "spawn/coin-drop",
+  "group": "生灭",
+  "label": "金币掉落",
+  "feature": "金币弹跳",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Coin drop",
+  "duration": 3,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "death",
+   "loot",
+   "coins",
+   "gold",
+   "drop",
+   "pickup",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   160,
+   88
+  ]
+ },
+ {
+  "id": "spawn/disintegrate",
+  "group": "生灭",
+  "label": "解体消散",
+  "feature": "角色离散粒子",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Disintegrate",
+  "duration": 3.4,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "death",
+   "disintegrate",
+   "dissolve",
+   "pixels",
+   "energy",
+   "light",
+   "one-shot"
+  ],
+  "size": [
+   176,
+   100
+  ],
+  "actor": 2
+ },
+ {
+  "id": "spawn/dissolve-burn",
+  "group": "生灭",
+  "label": "燃烧溶解",
+  "feature": "燃烧溶解",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Dissolve burn",
+  "duration": 3.6,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "death",
+   "burn",
+   "fire",
+   "ash",
+   "dissolve",
+   "embers",
+   "one-shot"
+  ],
+  "size": [
+   96,
+   112
+  ],
+  "actor": 2
+ },
+ {
+  "id": "spawn/egg-hatch",
+  "group": "生灭",
+  "label": "破壳孵化",
+  "feature": "蛋壳破裂及孵化主体",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Egg hatch",
+  "duration": 3.1,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "egg",
+   "hatch",
+   "birth",
+   "crack",
+   "shell",
+   "light",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   120,
+   96
+  ]
+ },
+ {
+  "id": "spawn/poof",
+  "group": "生灭",
+  "label": "烟团闪现",
+  "feature": "消失烟团",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Poof",
+  "duration": 1.6,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "death",
+   "despawn",
+   "smoke",
+   "poof",
+   "cartoon",
+   "one-shot"
+  ],
+  "size": [
+   112,
+   92
+  ]
+ },
+ {
+  "id": "spawn/respawn-beam",
+  "group": "生灭",
+  "label": "重生光束",
+  "feature": "复活光束",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Respawn beam",
+  "duration": 2.5,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "respawn",
+   "beam",
+   "teleport",
+   "scanline",
+   "light",
+   "one-shot"
+  ],
+  "size": [
+   128,
+   150
+  ],
+  "actor": 2
+ },
+ {
+  "id": "spawn/shatter-death",
+  "group": "生灭",
+  "label": "碎裂死亡",
+  "feature": "角色分块破碎",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Shatter death",
+  "duration": 3.3,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "death",
+   "ice",
+   "freeze",
+   "shatter",
+   "shards",
+   "one-shot"
+  ],
+  "size": [
+   172,
+   96
+  ],
+  "actor": 2
+ },
+ {
+  "id": "spawn/soul-rise",
+  "group": "生灭",
+  "label": "灵魂升起",
+  "feature": "灵魂剪影",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Soul rise",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "death",
+   "soul",
+   "ghost",
+   "spirit",
+   "rise",
+   "light",
+   "one-shot"
+  ],
+  "size": [
+   96,
+   140
+  ],
+  "actor": 2
+ },
+ {
+  "id": "spawn/spawn-portal",
+  "group": "生灭",
+  "label": "出生传送门",
+  "feature": "传送门开合及内部景深",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Spawn portal",
+  "duration": 3.8,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "portal",
+   "summon",
+   "rift",
+   "arcane",
+   "smoke",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   150
+  ]
+ },
+ {
+  "id": "spawn/summon-rise",
+  "group": "生灭",
+  "label": "召唤升起",
+  "feature": "召唤体升起与遮挡",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Summon rise",
+  "duration": 4.6,
+  "loop": false,
+  "tags": [
+   "spawn",
+   "summon",
+   "demon",
+   "rise",
+   "runes",
+   "dust",
+   "rubble",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   176,
+   116
+  ]
+ },
+ {
+  "id": "arcane/arcane-beam",
+  "group": "奥术",
+  "label": "奥术光束",
+  "feature": "奥术光束",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Arcane beam",
+  "duration": 1.2,
+  "loop": true,
+  "tags": [
+   "arcane",
+   "beam",
+   "laser",
+   "ray",
+   "magic",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   264,
+   100
+  ],
+  "actor": 2
+ },
+ {
+  "id": "arcane/arcane-missiles",
+  "group": "奥术",
+  "label": "奥术飞弹",
+  "feature": "多弹路径与依次命中",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Arcane missiles",
+  "duration": 1.75,
+  "loop": false,
+  "tags": [
+   "arcane",
+   "missile",
+   "projectile",
+   "homing",
+   "volley",
+   "magic",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   240,
+   116
+  ],
+  "actor": 2
+ },
+ {
+  "id": "arcane/arcane-orb",
+  "group": "奥术",
+  "label": "奥术法球",
+  "feature": "奥术球",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Arcane orb",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "arcane",
+   "orb",
+   "sphere",
+   "magic",
+   "floating",
+   "loop"
+  ],
+  "size": [
+   136,
+   112
+  ]
+ },
+ {
+  "id": "arcane/blink-in",
+  "group": "奥术",
+  "label": "闪现进入",
+  "feature": "闪入挤压",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Blink in",
+  "duration": 1.4,
+  "loop": false,
+  "tags": [
+   "arcane",
+   "blink",
+   "teleport",
+   "appear",
+   "movement",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   136,
+   96
+  ],
+  "actor": 2
+ },
+ {
+  "id": "arcane/blink-out",
+  "group": "奥术",
+  "label": "闪现消失",
+  "feature": "闪出挤压",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Blink out",
+  "duration": 1.6,
+  "loop": false,
+  "tags": [
+   "arcane",
+   "blink",
+   "teleport",
+   "vanish",
+   "movement",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   136,
+   96
+  ],
+  "actor": 2
+ },
+ {
+  "id": "arcane/magic-circle-cast",
+  "group": "奥术",
+  "label": "施法魔法阵",
+  "feature": "施法阵分层时序",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Magic circle cast",
+  "duration": 3.9,
+  "loop": false,
+  "tags": [
+   "arcane",
+   "magic",
+   "circle",
+   "rune",
+   "cast",
+   "column",
+   "summon",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   220
+  ]
+ },
+ {
+  "id": "arcane/mana-burst",
+  "group": "奥术",
+  "label": "魔力爆发",
+  "feature": "法力爆发符号",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Mana burst",
+  "duration": 1.8,
+  "loop": false,
+  "tags": [
+   "arcane",
+   "burst",
+   "mana",
+   "rune",
+   "nova",
+   "magic",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   150
+  ]
+ },
+ {
+  "id": "arcane/portal",
+  "group": "奥术",
+  "label": "传送门",
+  "feature": "入口漩涡和内外层",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Portal",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "arcane",
+   "portal",
+   "rift",
+   "teleport",
+   "magic",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   152,
+   116
+  ]
+ },
+ {
+  "id": "arcane/rune-circle",
+  "group": "奥术",
+  "label": "符文法阵",
+  "feature": "旋转符文与追光",
+  "status": "已支持",
+  "ready": true,
+  "name": "Rune circle",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "arcane",
+   "rune",
+   "circle",
+   "magic",
+   "aura",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   136,
+   100
+  ]
+ },
+ {
+  "id": "arcane/spell-charge",
+  "group": "奥术",
+  "label": "法术蓄力",
+  "feature": "蓄力弧与光点",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Spell charge",
+  "duration": 1.6,
+  "loop": true,
+  "tags": [
+   "arcane",
+   "charge",
+   "spell",
+   "orb",
+   "cast",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   120,
+   86
+  ],
+  "actor": 2
+ },
+ {
+  "id": "arcane/star-fall",
+  "group": "奥术",
+  "label": "星落",
+  "feature": "落星尾迹",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Star fall",
+  "duration": 2.5,
+  "loop": false,
+  "tags": [
+   "arcane",
+   "star",
+   "meteor",
+   "rain",
+   "aoe",
+   "magic",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   232,
+   172
+  ]
+ },
+ {
+  "id": "arcane/time-stop",
+  "group": "奥术",
+  "label": "时间停止",
+  "feature": "时停钟面与停顿",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Time stop",
+  "duration": 3.6,
+  "loop": false,
+  "tags": [
+   "arcane",
+   "time",
+   "clock",
+   "freeze",
+   "stop",
+   "shatter",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   196,
+   136
+  ]
+ },
+ {
+  "id": "holy/blessing",
+  "group": "神圣",
+  "label": "祝福",
+  "feature": "祝福附着",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Blessing",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "holy",
+   "blessing",
+   "buff",
+   "light",
+   "sparkle",
+   "character",
+   "loop"
+  ],
+  "size": [
+   80,
+   128
+  ],
+  "actor": 2
+ },
+ {
+  "id": "holy/divine-shield",
+  "group": "神圣",
+  "label": "神圣护盾",
+  "feature": "神盾包络",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Divine shield",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "holy",
+   "shield",
+   "bubble",
+   "barrier",
+   "buff",
+   "character",
+   "loop"
+  ],
+  "size": [
+   88,
+   84
+  ],
+  "actor": 2
+ },
+ {
+  "id": "holy/feather-burst",
+  "group": "神圣",
+  "label": "羽毛迸发",
+  "feature": "羽毛群",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Feather burst",
+  "duration": 3,
+  "loop": false,
+  "tags": [
+   "holy",
+   "feather",
+   "burst",
+   "poof",
+   "angel",
+   "bird",
+   "one-shot"
+  ],
+  "size": [
+   160,
+   160
+  ]
+ },
+ {
+  "id": "holy/halo",
+  "group": "神圣",
+  "label": "光环",
+  "feature": "头顶光环",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Halo",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "holy",
+   "halo",
+   "saint",
+   "buff",
+   "glow",
+   "character",
+   "loop"
+  ],
+  "size": [
+   56,
+   80
+  ],
+  "actor": 2
+ },
+ {
+  "id": "holy/heal",
+  "group": "神圣",
+  "label": "单体治疗",
+  "feature": "治疗花瓣与升环",
+  "status": "已支持",
+  "ready": true,
+  "name": "Heal",
+  "duration": 1.9,
+  "loop": false,
+  "tags": [
+   "holy",
+   "heal",
+   "restore",
+   "buff",
+   "petals",
+   "hearts",
+   "character",
+   "one-shot"
+  ],
+  "size": [
+   80,
+   104
+  ],
+  "actor": 2
+ },
+ {
+  "id": "holy/heal-aoe",
+  "group": "神圣",
+  "label": "群体治疗",
+  "feature": "群疗十字与圈",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Healing ring",
+  "duration": 2.9,
+  "loop": false,
+  "tags": [
+   "holy",
+   "heal",
+   "aoe",
+   "ring",
+   "plus",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   256,
+   136
+  ]
+ },
+ {
+  "id": "holy/holy-pillar",
+  "group": "神圣",
+  "label": "圣光柱",
+  "feature": "光柱与羽毛",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Holy pillar",
+  "duration": 3.5,
+  "loop": false,
+  "tags": [
+   "holy",
+   "pillar",
+   "light",
+   "rays",
+   "aoe",
+   "sigil",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   192,
+   232
+  ]
+ },
+ {
+  "id": "holy/resurrection",
+  "group": "神圣",
+  "label": "复活",
+  "feature": "复活体重构及羽翼",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Resurrection",
+  "duration": 4.8,
+  "loop": false,
+  "tags": [
+   "holy",
+   "revive",
+   "resurrect",
+   "wings",
+   "halo",
+   "light",
+   "character",
+   "one-shot"
+  ],
+  "size": [
+   192,
+   160
+  ],
+  "actor": 2
+ },
+ {
+  "id": "holy/smite",
+  "group": "神圣",
+  "label": "神罚",
+  "feature": "圣击光柱",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Smite",
+  "duration": 2.8,
+  "loop": false,
+  "tags": [
+   "holy",
+   "smite",
+   "strike",
+   "impact",
+   "light",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   224,
+   176
+  ]
+ },
+ {
+  "id": "holy/sunburst",
+  "group": "神圣",
+  "label": "日耀爆发",
+  "feature": "日芒放射",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Sunburst",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "holy",
+   "sun",
+   "radiant",
+   "rays",
+   "light",
+   "glow",
+   "loop"
+  ],
+  "size": [
+   128,
+   128
+  ]
+ },
+ {
+  "id": "shadow/black-hole",
+  "group": "暗影",
+  "label": "黑洞",
+  "feature": "黑洞吸积与遮光",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Black hole",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "shadow",
+   "black-hole",
+   "void",
+   "space",
+   "gravity",
+   "dark",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   184,
+   132
+  ]
+ },
+ {
+  "id": "shadow/curse",
+  "group": "暗影",
+  "label": "诅咒",
+  "feature": "诅咒刻痕和角色重染",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Curse",
+  "duration": 3.4,
+  "loop": false,
+  "tags": [
+   "shadow",
+   "curse",
+   "debuff",
+   "skull",
+   "status",
+   "dark",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   112,
+   124
+  ],
+  "actor": 2
+ },
+ {
+  "id": "shadow/dark-explosion",
+  "group": "暗影",
+  "label": "暗影爆炸",
+  "feature": "暗爆多层负光",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Dark explosion",
+  "duration": 3.8,
+  "loop": false,
+  "tags": [
+   "shadow",
+   "explosion",
+   "void",
+   "dark",
+   "magic",
+   "impact",
+   "one-shot"
+  ],
+  "size": [
+   280,
+   248
+  ]
+ },
+ {
+  "id": "shadow/eclipse",
+  "group": "暗影",
+  "label": "日蚀",
+  "feature": "日食遮光",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Eclipse",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "shadow",
+   "eclipse",
+   "moon",
+   "sun",
+   "corona",
+   "sky",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   160,
+   144
+  ]
+ },
+ {
+  "id": "shadow/grasping-hands",
+  "group": "暗影",
+  "label": "幽冥鬼手",
+  "feature": "暗手轮廓与抓取",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Grasping hands",
+  "duration": 3.1,
+  "loop": false,
+  "tags": [
+   "shadow",
+   "hands",
+   "arms",
+   "grab",
+   "ground",
+   "dark",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   116
+  ]
+ },
+ {
+  "id": "shadow/hex-sigil",
+  "group": "暗影",
+  "label": "诅咒印记",
+  "feature": "六芒咒印",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Hex sigil",
+  "duration": 4.2,
+  "loop": false,
+  "tags": [
+   "shadow",
+   "hex",
+   "sigil",
+   "rune",
+   "curse",
+   "magic",
+   "circle",
+   "one-shot"
+  ],
+  "size": [
+   168,
+   128
+  ]
+ },
+ {
+  "id": "shadow/life-steal",
+  "group": "暗影",
+  "label": "吸血",
+  "feature": "生命虹吸轨迹",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Life steal",
+  "duration": 2.2,
+  "loop": false,
+  "tags": [
+   "shadow",
+   "life-steal",
+   "drain",
+   "blood",
+   "heal",
+   "directional",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   184,
+   100
+  ],
+  "actor": 2
+ },
+ {
+  "id": "shadow/necro-skulls",
+  "group": "暗影",
+  "label": "亡灵骷髅",
+  "feature": "骷髅造型",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Necro skulls",
+  "duration": 3,
+  "loop": true,
+  "tags": [
+   "shadow",
+   "necromancy",
+   "skull",
+   "orbit",
+   "ghost",
+   "spectral",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   136,
+   116
+  ]
+ },
+ {
+  "id": "shadow/shadow-flames",
+  "group": "暗影",
+  "label": "暗焰",
+  "feature": "暗火纹理",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Shadow flames",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "shadow",
+   "fire",
+   "flame",
+   "ground",
+   "dark",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   104,
+   112
+  ]
+ },
+ {
+  "id": "shadow/shadow-tendrils",
+  "group": "暗影",
+  "label": "暗影触须",
+  "feature": "触须分叉与形变",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Shadow tendrils",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "shadow",
+   "tentacle",
+   "tendril",
+   "ground",
+   "dark",
+   "magic",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   130
+  ]
+ },
+ {
+  "id": "shadow/soul-drain",
+  "group": "暗影",
+  "label": "灵魂汲取",
+  "feature": "灵魂流线",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Soul drain",
+  "duration": 3.2,
+  "loop": true,
+  "tags": [
+   "shadow",
+   "soul",
+   "drain",
+   "necromancy",
+   "funnel",
+   "directional",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   208,
+   120
+  ]
+ },
+ {
+  "id": "shadow/void-orb",
+  "group": "暗影",
+  "label": "虚空法球",
+  "feature": "虚空球晕",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Void orb",
+  "duration": 3.2,
+  "loop": true,
+  "tags": [
+   "shadow",
+   "void",
+   "orb",
+   "vortex",
+   "dark",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   168,
+   160
+  ]
+ },
+ {
+  "id": "status/bleeding",
+  "group": "状态",
+  "label": "流血",
+  "feature": "出血附着",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Bleeding",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "status",
+   "bleed",
+   "blood",
+   "dot",
+   "debuff",
+   "wound",
+   "loop"
+  ],
+  "size": [
+   60,
+   56
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/burning",
+  "group": "状态",
+  "label": "燃烧",
+  "feature": "贴体燃烧",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Burning",
+  "duration": 1.2,
+  "loop": true,
+  "tags": [
+   "status",
+   "fire",
+   "burn",
+   "dot",
+   "debuff",
+   "loop"
+  ],
+  "size": [
+   72,
+   80
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/charmed",
+  "group": "状态",
+  "label": "魅惑",
+  "feature": "魅惑图标",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Charmed",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "status",
+   "charm",
+   "love",
+   "hearts",
+   "debuff",
+   "loop"
+  ],
+  "size": [
+   60,
+   76
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/confused",
+  "group": "状态",
+  "label": "混乱",
+  "feature": "混乱图标",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Confused",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "status",
+   "confused",
+   "confusion",
+   "dizzy",
+   "debuff",
+   "loop"
+  ],
+  "size": [
+   60,
+   78
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/cursed",
+  "group": "状态",
+  "label": "中咒",
+  "feature": "诅咒图标与染色",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Cursed",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "status",
+   "curse",
+   "hex",
+   "dark",
+   "debuff",
+   "shadow",
+   "loop"
+  ],
+  "size": [
+   64,
+   84
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/frozen",
+  "group": "状态",
+  "label": "冻结",
+  "feature": "冻结人体材质",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Frozen",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "status",
+   "ice",
+   "freeze",
+   "frozen",
+   "cold",
+   "chill",
+   "debuff",
+   "loop"
+  ],
+  "size": [
+   72,
+   64
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/haste",
+  "group": "状态",
+  "label": "加速",
+  "feature": "加速残像",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Haste",
+  "duration": 1.2,
+  "loop": true,
+  "tags": [
+   "status",
+   "haste",
+   "speed",
+   "fast",
+   "buff",
+   "directional",
+   "loop"
+  ],
+  "size": [
+   100,
+   56
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/petrified",
+  "group": "状态",
+  "label": "石化",
+  "feature": "石化渐变与裂痕",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Petrified",
+  "duration": 3.8,
+  "loop": false,
+  "tags": [
+   "status",
+   "stone",
+   "petrify",
+   "petrified",
+   "debuff",
+   "death",
+   "one-shot"
+  ],
+  "size": [
+   120,
+   74
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/poisoned",
+  "group": "状态",
+  "label": "中毒",
+  "feature": "中毒重染",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Poisoned",
+  "duration": 1.6,
+  "loop": true,
+  "tags": [
+   "status",
+   "poison",
+   "toxic",
+   "dot",
+   "debuff",
+   "sick",
+   "loop"
+  ],
+  "size": [
+   72,
+   64
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/rage",
+  "group": "状态",
+  "label": "狂怒",
+  "feature": "怒气染色与图标",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Rage",
+  "duration": 1.2,
+  "loop": true,
+  "tags": [
+   "status",
+   "rage",
+   "berserk",
+   "anger",
+   "buff",
+   "loop"
+  ],
+  "size": [
+   80,
+   80
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/sleep",
+  "group": "状态",
+  "label": "睡眠",
+  "feature": "睡眠眼部及文字",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Sleep",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "status",
+   "sleep",
+   "zzz",
+   "rest",
+   "debuff",
+   "loop"
+  ],
+  "size": [
+   60,
+   82
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/slowed",
+  "group": "状态",
+  "label": "减速",
+  "feature": "减速覆盖",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Slowed",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "status",
+   "slow",
+   "time",
+   "clock",
+   "debuff",
+   "loop"
+  ],
+  "size": [
+   64,
+   76
+  ],
+  "actor": 2
+ },
+ {
+  "id": "status/stunned",
+  "group": "状态",
+  "label": "眩晕",
+  "feature": "眩晕星环",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Stunned",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "status",
+   "stun",
+   "dizzy",
+   "daze",
+   "stars",
+   "birds",
+   "debuff",
+   "loop"
+  ],
+  "size": [
+   60,
+   64
+  ],
+  "actor": 2
+ },
+ {
+  "id": "nature/acid-splash",
+  "group": "自然",
+  "label": "酸液飞溅",
+  "feature": "酸液水片",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Acid splash",
+  "duration": 2.8,
+  "loop": false,
+  "tags": [
+   "nature",
+   "acid",
+   "poison",
+   "splash",
+   "liquid",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   184,
+   116
+  ]
+ },
+ {
+  "id": "nature/boulder",
+  "group": "自然",
+  "label": "巨石",
+  "feature": "滚石轮廓及破碎",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Boulder",
+  "duration": 2.3,
+  "loop": false,
+  "tags": [
+   "nature",
+   "earth",
+   "rock",
+   "projectile",
+   "impact",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   264,
+   120
+  ]
+ },
+ {
+  "id": "nature/earth-spike",
+  "group": "自然",
+  "label": "地刺",
+  "feature": "地刺与裂口",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Earth spike",
+  "duration": 3.4,
+  "loop": false,
+  "tags": [
+   "nature",
+   "earth",
+   "stone",
+   "spike",
+   "ground",
+   "attack",
+   "one-shot"
+  ],
+  "size": [
+   272,
+   150
+  ]
+ },
+ {
+  "id": "nature/healing-bloom",
+  "group": "自然",
+  "label": "治愈花开",
+  "feature": "花朵展开层次",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Healing bloom",
+  "duration": 3.3,
+  "loop": false,
+  "tags": [
+   "nature",
+   "heal",
+   "flower",
+   "plant",
+   "buff",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   124,
+   120
+  ]
+ },
+ {
+  "id": "nature/leaf-storm",
+  "group": "自然",
+  "label": "叶片风暴",
+  "feature": "叶片旋舞",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Leaf storm",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "nature",
+   "wind",
+   "leaves",
+   "buff",
+   "aura",
+   "actor",
+   "loop"
+  ],
+  "size": [
+   112,
+   104
+  ],
+  "actor": 2
+ },
+ {
+  "id": "nature/poison-cloud",
+  "group": "自然",
+  "label": "毒云",
+  "feature": "毒气云",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Poison cloud",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "nature",
+   "poison",
+   "gas",
+   "cloud",
+   "miasma",
+   "toxic",
+   "area",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   256,
+   100
+  ]
+ },
+ {
+  "id": "nature/quake",
+  "group": "自然",
+  "label": "地震",
+  "feature": "震地浮石",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Quake",
+  "duration": 3.1,
+  "loop": false,
+  "tags": [
+   "nature",
+   "earth",
+   "quake",
+   "rift",
+   "aoe",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   288,
+   104
+  ]
+ },
+ {
+  "id": "nature/root-snare",
+  "group": "自然",
+  "label": "树根缠绕",
+  "feature": "缠绕根系遮挡",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Root snare",
+  "duration": 2.7,
+  "loop": false,
+  "tags": [
+   "nature",
+   "roots",
+   "plant",
+   "snare",
+   "root",
+   "status",
+   "actor",
+   "one-shot"
+  ],
+  "size": [
+   128,
+   96
+  ],
+  "actor": 2
+ },
+ {
+  "id": "nature/spore-burst",
+  "group": "自然",
+  "label": "孢子爆散",
+  "feature": "孢子散射",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Spore burst",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "nature",
+   "mushroom",
+   "spores",
+   "poison",
+   "cloud",
+   "ground",
+   "one-shot"
+  ],
+  "size": [
+   212,
+   132
+  ]
+ },
+ {
+  "id": "nature/thorns",
+  "group": "自然",
+  "label": "荆棘",
+  "feature": "荆棘生长",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Thorns",
+  "duration": 2.4,
+  "loop": false,
+  "tags": [
+   "nature",
+   "thorns",
+   "plant",
+   "spikes",
+   "ground",
+   "attack",
+   "one-shot"
+  ],
+  "size": [
+   232,
+   92
+  ]
+ },
+ {
+  "id": "nature/tornado",
+  "group": "自然",
+  "label": "龙卷风",
+  "feature": "龙卷风体与卷入碎屑",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Tornado",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "nature",
+   "wind",
+   "tornado",
+   "storm",
+   "hazard",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   196,
+   168
+  ]
+ },
+ {
+  "id": "nature/toxic-puddle",
+  "group": "自然",
+  "label": "毒液池",
+  "feature": "毒池表面与腐蚀",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Toxic puddle",
+  "duration": 4,
+  "loop": true,
+  "tags": [
+   "nature",
+   "poison",
+   "toxic",
+   "sludge",
+   "tar",
+   "puddle",
+   "hazard",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   176,
+   100
+  ]
+ },
+ {
+  "id": "nature/vine-whip",
+  "group": "自然",
+  "label": "藤鞭",
+  "feature": "藤鞭曲线及叶片",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Vine whip",
+  "duration": 1.4,
+  "loop": false,
+  "tags": [
+   "nature",
+   "vine",
+   "plant",
+   "whip",
+   "melee",
+   "directional",
+   "one-shot"
+  ],
+  "size": [
+   216,
+   128
+  ]
+ },
+ {
+  "id": "weather/aurora",
+  "group": "天气",
+  "label": "极光",
+  "feature": "极光幕折叠",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Aurora",
+  "duration": 12,
+  "loop": true,
+  "tags": [
+   "weather",
+   "aurora",
+   "northern lights",
+   "sky",
+   "night",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/blizzard",
+  "group": "天气",
+  "label": "暴风雪",
+  "feature": "暴雪风场",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Blizzard",
+  "duration": 8,
+  "loop": true,
+  "tags": [
+   "weather",
+   "blizzard",
+   "snow",
+   "wind",
+   "storm",
+   "winter",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/cherry-blossoms",
+  "group": "天气",
+  "label": "樱花飘落",
+  "feature": "飘落花瓣",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Cherry blossoms",
+  "duration": 10,
+  "loop": true,
+  "tags": [
+   "weather",
+   "cherry blossom",
+   "sakura",
+   "petals",
+   "spring",
+   "wind",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/clouds",
+  "group": "天气",
+  "label": "浮云",
+  "feature": "云层体积与遮挡",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Clouds",
+  "duration": 12,
+  "loop": true,
+  "tags": [
+   "weather",
+   "clouds",
+   "moon",
+   "night",
+   "sky",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/falling-leaves",
+  "group": "天气",
+  "label": "落叶",
+  "feature": "飘叶",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Falling leaves",
+  "duration": 10,
+  "loop": true,
+  "tags": [
+   "weather",
+   "leaves",
+   "autumn",
+   "fall",
+   "wind",
+   "nature",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/fireflies",
+  "group": "天气",
+  "label": "萤火虫",
+  "feature": "萤火点群",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Fireflies",
+  "duration": 12,
+  "loop": true,
+  "tags": [
+   "weather",
+   "fireflies",
+   "night",
+   "glow",
+   "meadow",
+   "nature",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/fog",
+  "group": "天气",
+  "label": "雾气",
+  "feature": "雾场",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Fog",
+  "duration": 12,
+  "loop": true,
+  "tags": [
+   "weather",
+   "fog",
+   "mist",
+   "haze",
+   "night",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/god-rays",
+  "group": "天气",
+  "label": "云隙光",
+  "feature": "光束遮挡",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "God rays",
+  "duration": 10,
+  "loop": true,
+  "tags": [
+   "weather",
+   "god rays",
+   "light",
+   "sunbeam",
+   "dust",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/rain",
+  "group": "天气",
+  "label": "降雨",
+  "feature": "雨丝与冠状溅滴",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Rain",
+  "duration": 8,
+  "loop": true,
+  "tags": [
+   "weather",
+   "rain",
+   "storm",
+   "water",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/shooting-stars",
+  "group": "天气",
+  "label": "流星雨",
+  "feature": "流星轨迹",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Shooting stars",
+  "duration": 10,
+  "loop": true,
+  "tags": [
+   "weather",
+   "meteor",
+   "shooting star",
+   "night",
+   "sky",
+   "stars",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/snow",
+  "group": "天气",
+  "label": "飘雪",
+  "feature": "雪粒",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Snow",
+  "duration": 12,
+  "loop": true,
+  "tags": [
+   "weather",
+   "snow",
+   "winter",
+   "cold",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "weather/storm",
+  "group": "天气",
+  "label": "雷暴",
+  "feature": "风暴树影与多层天气",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Storm",
+  "duration": 10,
+  "loop": true,
+  "tags": [
+   "weather",
+   "storm",
+   "rain",
+   "lightning",
+   "thunder",
+   "ambient",
+   "loop"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "ui/achievement",
+  "group": "界面",
+  "label": "成就解锁",
+  "feature": "成就面板与字形",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Achievement",
+  "duration": 2.4,
+  "loop": false,
+  "tags": [
+   "ui",
+   "achievement",
+   "toast",
+   "medal",
+   "reward",
+   "text",
+   "one-shot"
+  ],
+  "size": [
+   220,
+   72
+  ]
+ },
+ {
+  "id": "ui/coin-collect",
+  "group": "界面",
+  "label": "收集金币",
+  "feature": "金币计数面板",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Coin collect",
+  "duration": 2.45,
+  "loop": false,
+  "tags": [
+   "ui",
+   "coins",
+   "pickup",
+   "reward",
+   "hud",
+   "counter",
+   "one-shot"
+  ],
+  "size": [
+   176,
+   116
+  ]
+ },
+ {
+  "id": "ui/combo-counter",
+  "group": "界面",
+  "label": "连击计数",
+  "feature": "连击排字",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Combo counter",
+  "duration": 1.45,
+  "loop": false,
+  "tags": [
+   "ui",
+   "combo",
+   "counter",
+   "combat",
+   "text",
+   "one-shot"
+  ],
+  "size": [
+   208,
+   100
+  ],
+  "hook": "drawWord"
+ },
+ {
+  "id": "ui/confetti",
+  "group": "界面",
+  "label": "彩纸礼花",
+  "feature": "彩纸粒子",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Confetti",
+  "duration": 3.4,
+  "loop": false,
+  "tags": [
+   "ui",
+   "celebration",
+   "confetti",
+   "party",
+   "reward",
+   "one-shot"
+  ],
+  "size": [
+   200,
+   140
+  ]
+ },
+ {
+  "id": "ui/countdown",
+  "group": "界面",
+  "label": "倒计时",
+  "feature": "倒数变形",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Countdown",
+  "duration": 3.1,
+  "loop": false,
+  "tags": [
+   "ui",
+   "countdown",
+   "start",
+   "timer",
+   "text",
+   "one-shot"
+  ],
+  "size": [
+   152,
+   136
+  ]
+ },
+ {
+  "id": "ui/crit-number",
+  "group": "界面",
+  "label": "暴击数字",
+  "feature": "暴击排字",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Crit number",
+  "duration": 1.5,
+  "loop": false,
+  "tags": [
+   "ui",
+   "critical",
+   "damage",
+   "number",
+   "combat",
+   "text",
+   "one-shot"
+  ],
+  "size": [
+   152,
+   120
+  ]
+ },
+ {
+  "id": "ui/damage-number",
+  "group": "界面",
+  "label": "伤害数字",
+  "feature": "伤害数字",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Damage number",
+  "duration": 1.05,
+  "loop": false,
+  "tags": [
+   "ui",
+   "damage",
+   "number",
+   "combat",
+   "text",
+   "hit",
+   "one-shot"
+  ],
+  "size": [
+   76,
+   68
+  ],
+  "hook": "drawWord"
+ },
+ {
+  "id": "ui/exclamation",
+  "group": "界面",
+  "label": "感叹号",
+  "feature": "惊叹号图标",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Exclamation",
+  "duration": 1.4,
+  "loop": false,
+  "tags": [
+   "ui",
+   "alert",
+   "surprise",
+   "emote",
+   "character",
+   "one-shot"
+  ],
+  "size": [
+   84,
+   104
+  ],
+  "actor": 2
+ },
+ {
+  "id": "ui/health-bar-hit",
+  "group": "界面",
+  "label": "血条受击",
+  "feature": "血条分段反馈",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Health bar hit",
+  "duration": 2,
+  "loop": false,
+  "tags": [
+   "ui",
+   "health",
+   "hud",
+   "damage",
+   "bar",
+   "one-shot"
+  ],
+  "size": [
+   160,
+   64
+  ]
+ },
+ {
+  "id": "ui/heart-lost",
+  "group": "界面",
+  "label": "失去爱心",
+  "feature": "破心图标",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Heart lost",
+  "duration": 1.5,
+  "loop": false,
+  "tags": [
+   "ui",
+   "health",
+   "heart",
+   "hud",
+   "damage",
+   "one-shot"
+  ],
+  "size": [
+   96,
+   88
+  ]
+ },
+ {
+  "id": "ui/level-up",
+  "group": "界面",
+  "label": "等级提升",
+  "feature": "升级角色和文字联动",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Level up",
+  "duration": 3.2,
+  "loop": false,
+  "tags": [
+   "ui",
+   "level",
+   "reward",
+   "text",
+   "light",
+   "one-shot"
+  ],
+  "size": [
+   176,
+   138
+  ],
+  "actor": 2
+ },
+ {
+  "id": "ui/quest-complete",
+  "group": "界面",
+  "label": "任务完成",
+  "feature": "任务完成排字",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Quest complete",
+  "duration": 2.6,
+  "loop": false,
+  "tags": [
+   "ui",
+   "quest",
+   "banner",
+   "reward",
+   "text",
+   "one-shot"
+  ],
+  "size": [
+   204,
+   92
+  ]
+ },
+ {
+  "id": "pickups/chest-open",
+  "group": "拾取",
+  "label": "宝箱开启",
+  "feature": "宝箱结构与掉落",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Chest open",
+  "duration": 4.6,
+  "loop": false,
+  "tags": [
+   "pickup",
+   "chest",
+   "treasure",
+   "loot",
+   "reward",
+   "gold",
+   "one-shot"
+  ],
+  "size": [
+   176,
+   112
+  ]
+ },
+ {
+  "id": "pickups/coin-spin",
+  "group": "拾取",
+  "label": "金币旋转",
+  "feature": "金币转面",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Coin spin",
+  "duration": 1.6,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "coin",
+   "gold",
+   "money",
+   "loop"
+  ],
+  "size": [
+   56,
+   56
+  ]
+ },
+ {
+  "id": "pickups/collect-burst",
+  "group": "拾取",
+  "label": "拾取爆闪",
+  "feature": "拾取闪光",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Collect burst",
+  "duration": 1.35,
+  "loop": false,
+  "tags": [
+   "pickup",
+   "collect",
+   "burst",
+   "sparkle",
+   "reward",
+   "one-shot"
+  ],
+  "size": [
+   112,
+   108
+  ]
+ },
+ {
+  "id": "pickups/crystal-shard",
+  "group": "拾取",
+  "label": "水晶碎片",
+  "feature": "水晶切面",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Crystal shard",
+  "duration": 3.2,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "crystal",
+   "shard",
+   "relic",
+   "broken",
+   "loop"
+  ],
+  "size": [
+   64,
+   76
+  ]
+ },
+ {
+  "id": "pickups/gem-spin",
+  "group": "拾取",
+  "label": "宝石旋转",
+  "feature": "宝石旋转",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Gem spin",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "gem",
+   "jewel",
+   "treasure",
+   "ruby",
+   "loop"
+  ],
+  "size": [
+   64,
+   64
+  ]
+ },
+ {
+  "id": "pickups/heart-pickup",
+  "group": "拾取",
+  "label": "爱心拾取",
+  "feature": "心形曲面",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Heart pickup",
+  "duration": 1.2,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "heart",
+   "health",
+   "life",
+   "loop"
+  ],
+  "size": [
+   56,
+   60
+  ]
+ },
+ {
+  "id": "pickups/key-glint",
+  "group": "拾取",
+  "label": "钥匙闪光",
+  "feature": "钥匙实体造型",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Key glint",
+  "duration": 2,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "key",
+   "unlock",
+   "item",
+   "loop"
+  ],
+  "size": [
+   72,
+   60
+  ]
+ },
+ {
+  "id": "pickups/loot-beam",
+  "group": "拾取",
+  "label": "战利品光柱",
+  "feature": "战利品光柱",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Loot beam",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "loot",
+   "beam",
+   "rarity",
+   "drop",
+   "item",
+   "loop"
+  ],
+  "size": [
+   96,
+   176
+  ]
+ },
+ {
+  "id": "pickups/potion",
+  "group": "拾取",
+  "label": "药水",
+  "feature": "药瓶玻璃与液面",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Potion",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "potion",
+   "flask",
+   "brew",
+   "magic",
+   "loop"
+  ],
+  "size": [
+   56,
+   72
+  ]
+ },
+ {
+  "id": "pickups/power-star",
+  "group": "拾取",
+  "label": "能量星",
+  "feature": "星形切面",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Power star",
+  "duration": 1.6,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "star",
+   "power-up",
+   "invincible",
+   "bonus",
+   "loop"
+  ],
+  "size": [
+   88,
+   84
+  ]
+ },
+ {
+  "id": "pickups/xp-orb",
+  "group": "拾取",
+  "label": "经验光球",
+  "feature": "经验球光晕",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "XP orb",
+  "duration": 1.8,
+  "loop": true,
+  "tags": [
+   "pickup",
+   "xp",
+   "orb",
+   "experience",
+   "energy",
+   "loop"
+  ],
+  "size": [
+   72,
+   56
+  ]
+ },
+ {
+  "id": "transitions/blinds",
+  "group": "转场",
+  "label": "百叶窗",
+  "feature": "百叶条带",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Blinds",
+  "duration": 2,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "blinds",
+   "slats",
+   "light",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ],
+  "hook": "rect"
+ },
+ {
+  "id": "transitions/burn-away",
+  "group": "转场",
+  "label": "燃烧擦除",
+  "feature": "燃烧边缘双场",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Burn away",
+  "duration": 3,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "burn",
+   "fire",
+   "embers",
+   "smoke",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "transitions/crt-off",
+  "group": "转场",
+  "label": "显像管关机",
+  "feature": "显像管收束",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "CRT off",
+  "duration": 2,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "crt",
+   "tv",
+   "retro",
+   "switch",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "transitions/diamond-wipe",
+  "group": "转场",
+  "label": "菱形擦除",
+  "feature": "菱形遮罩",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Diamond wipe",
+  "duration": 2,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "diamond",
+   "lattice",
+   "geometric",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ],
+  "hook": "rect"
+ },
+ {
+  "id": "transitions/glitch-wipe",
+  "group": "转场",
+  "label": "故障擦除",
+  "feature": "故障切片",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Glitch wipe",
+  "duration": 1.8,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "glitch",
+   "digital",
+   "rgb",
+   "bands",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "transitions/iris",
+  "group": "转场",
+  "label": "圆形光圈",
+  "feature": "圆形开合",
+  "status": "待批量适配",
+  "ready": false,
+  "name": "Iris",
+  "duration": 2.2,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "iris",
+   "circle",
+   "spotlight",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ],
+  "hook": "rect"
+ },
+ {
+  "id": "transitions/pixel-dissolve",
+  "group": "转场",
+  "label": "像素溶解",
+  "feature": "像素溶解风格替换",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Pixel dissolve",
+  "duration": 2.2,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "dissolve",
+   "pixel",
+   "blocks",
+   "glint",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "transitions/shatter-wipe",
+  "group": "转场",
+  "label": "碎裂转场",
+  "feature": "碎屏多边形轨迹",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Shatter wipe",
+  "duration": 2.8,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "shatter",
+   "glass",
+   "break",
+   "shards",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "transitions/slash-wipe",
+  "group": "转场",
+  "label": "斩切转场",
+  "feature": "斜切半平面",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Slash wipe",
+  "duration": 1.7,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "slash",
+   "blade",
+   "cut",
+   "sparks",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "transitions/star-iris",
+  "group": "转场",
+  "label": "星形光圈",
+  "feature": "星形遮罩",
+  "status": "待同类适配",
+  "ready": false,
+  "name": "Star iris",
+  "duration": 2.2,
+  "loop": false,
+  "tags": [
+   "transition",
+   "screen",
+   "iris",
+   "star",
+   "gold",
+   "wipe",
+   "one-shot"
+  ],
+  "size": [
+   320,
+   180
+  ]
+ },
+ {
+  "id": "critters/bat",
+  "group": "生物",
+  "label": "蝙蝠",
+  "feature": "蝙蝠翅帧",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Bat",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "critter",
+   "bat",
+   "night",
+   "flying",
+   "spooky",
+   "loop"
+  ],
+  "size": [
+   112,
+   80
+  ]
+ },
+ {
+  "id": "critters/bird",
+  "group": "生物",
+  "label": "飞鸟",
+  "feature": "飞鸟骨架",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Bird",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "critter",
+   "bird",
+   "flying",
+   "animal",
+   "loop"
+  ],
+  "size": [
+   112,
+   80
+  ]
+ },
+ {
+  "id": "critters/butterfly",
+  "group": "生物",
+  "label": "蝴蝶",
+  "feature": "蝶翼纹样",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Butterfly",
+  "duration": 3.2,
+  "loop": true,
+  "tags": [
+   "critter",
+   "butterfly",
+   "insect",
+   "flying",
+   "magic",
+   "glow",
+   "loop"
+  ],
+  "size": [
+   128,
+   88
+  ]
+ },
+ {
+  "id": "critters/eyeball",
+  "group": "生物",
+  "label": "魔眼",
+  "feature": "眼球结构",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Eyeball",
+  "duration": 3.2,
+  "loop": true,
+  "tags": [
+   "critter",
+   "eyeball",
+   "eye",
+   "monster",
+   "spooky",
+   "float",
+   "loop"
+  ],
+  "size": [
+   96,
+   108
+  ]
+ },
+ {
+  "id": "critters/fish-school",
+  "group": "生物",
+  "label": "鱼群",
+  "feature": "鱼群主体",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Fish school",
+  "duration": 4.8,
+  "loop": true,
+  "tags": [
+   "critter",
+   "fish",
+   "school",
+   "sea",
+   "underwater",
+   "swim",
+   "loop"
+  ],
+  "size": [
+   136,
+   80
+  ]
+ },
+ {
+  "id": "critters/flying-skull",
+  "group": "生物",
+  "label": "飞行骷髅",
+  "feature": "飞颅与火焰",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Flying skull",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "critter",
+   "skull",
+   "undead",
+   "fire",
+   "flying",
+   "monster",
+   "loop"
+  ],
+  "size": [
+   96,
+   132
+  ]
+ },
+ {
+  "id": "critters/frog",
+  "group": "生物",
+  "label": "青蛙",
+  "feature": "蛙跳与舌头",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Frog",
+  "duration": 2.6,
+  "loop": true,
+  "tags": [
+   "critter",
+   "frog",
+   "animal",
+   "hop",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   112,
+   88
+  ]
+ },
+ {
+  "id": "critters/ghost",
+  "group": "生物",
+  "label": "幽灵",
+  "feature": "幽灵轮廓",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Ghost",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "critter",
+   "ghost",
+   "spirit",
+   "undead",
+   "spooky",
+   "float",
+   "loop"
+  ],
+  "size": [
+   96,
+   100
+  ]
+ },
+ {
+  "id": "critters/jellyfish",
+  "group": "生物",
+  "label": "水母",
+  "feature": "水母触须",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Jellyfish",
+  "duration": 3.2,
+  "loop": true,
+  "tags": [
+   "critter",
+   "jellyfish",
+   "sea",
+   "underwater",
+   "glow",
+   "swim",
+   "loop"
+  ],
+  "size": [
+   96,
+   120
+  ]
+ },
+ {
+  "id": "critters/slime",
+  "group": "生物",
+  "label": "史莱姆",
+  "feature": "史莱姆变形",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Slime",
+  "duration": 1.8,
+  "loop": true,
+  "tags": [
+   "critter",
+   "slime",
+   "monster",
+   "hop",
+   "goo",
+   "loop"
+  ],
+  "size": [
+   112,
+   88
+  ]
+ },
+ {
+  "id": "critters/snake",
+  "group": "生物",
+  "label": "蛇",
+  "feature": "蛇身分节",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Snake",
+  "duration": 2.4,
+  "loop": true,
+  "tags": [
+   "critter",
+   "snake",
+   "reptile",
+   "ground",
+   "loop"
+  ],
+  "size": [
+   136,
+   56
+  ]
+ },
+ {
+  "id": "critters/wisp",
+  "group": "生物",
+  "label": "鬼火",
+  "feature": "灵火面部及尾焰",
+  "status": "待单独适配",
+  "ready": false,
+  "name": "Wisp",
+  "duration": 3.2,
+  "loop": true,
+  "tags": [
+   "critter",
+   "wisp",
+   "spirit",
+   "flame",
+   "magic",
+   "flying",
+   "loop"
+  ],
+  "size": [
+   128,
+   104
+  ]
+ }
+]

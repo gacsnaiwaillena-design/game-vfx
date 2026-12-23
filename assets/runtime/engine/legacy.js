@@ -1,0 +1,1 @@
+export const legacy=["fire/campfire","lightning/lightning-strike","explosions/big-explosion","melee/sword-slash","arcane/rune-circle","holy/heal"]

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>特效组合预览</title>
+<style>
+body{background:#0b0e17;color:#dce6fa;margin:5vh auto;width:min(92vw,960px);font:16px system-ui}
+canvas{width:100%;max-height:70vh;object-fit:contain;background:radial-gradient(ellipse,#19243b,transparent);border-radius:14px}
+div{display:flex;gap:12px;align-items:center;margin:16px 0}input{flex:1;min-width:0;accent-color:#94ebdc}
+button{background:#94ebdc;padding:8px 18px;border:0;border-radius:6px}p{color:#a5b8cc}
+</style>
+<h2>Game VFX</h2><canvas></canvas>
+<div><button>暂停</button><input type=range min=0 step=.001 value=0><output></output></div>
+<p>请通过本地 HTTP 服务打开。如已打开，请检查浏览器是否支持 WebGL 2。</p>
+<script type=module>
+const $=s=>document.querySelector(s)
+try{
+ const {createTimeline,recipe}=await import('./entry.js')
+ const player=createTimeline($('canvas')),bar=$('input')
+ $('p').textContent=recipe.layers.map(l=>l.id+' · '+l.mode).join('   /   ')
+ let t=0,last=performance.now(),play=true
+ bar.max=player.duration
+ function draw(){player.render(t);bar.value=t;$('output').value=t.toFixed(2)+' / '+player.duration.toFixed(2)+' s'}
+ function toggle(v){play=v;$('button').textContent=v?'暂停':'播放'}
+ $('button').onclick=()=>toggle(!play)
+ bar.oninput=()=>{toggle(false);t=+bar.value;draw()}
+ function tick(now){
+  if(play){t=(t+Math.max(0,now-last)/1000)%player.duration;draw()}
+  last=now;requestAnimationFrame(tick)
+ }
+ requestAnimationFrame(tick)
+ window.onpagehide=event=>{if(!event.persisted)player.dispose()}
+}catch(e){$('p').textContent=String(e);throw e}
+</script></html>
