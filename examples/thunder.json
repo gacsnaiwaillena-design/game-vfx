@@ -1,0 +1,9 @@
+{
+  "width": 1024, "height": 648,
+  "layers": [
+    {"id":"arcane/rune-circle","tint":"#6954ff","opacity":0.85,"speed":1.25},
+    {"id":"lightning/lightning-strike","tint":"#71bfff","start":0.2,"y":228,"blend":"screen"},
+    {"id":"impacts/crit-hit","start":0.96,"scale":0.48,"x":567,"y":391,"blend":"lighter","tint":"#e4aeff"}
+  ]
+}
+

@@ -1,8 +1,52 @@
-# game-vfx
+# Game VFX · 游戏特效工具箱
+
+244 个原版特效，21 类。17 个支持融合渲染，其余按项目需要适配。点击配方名查看参数。
+
+| [雷霆审判](examples/thunder.json) | [冰刃双斩](examples/slash.json) | [圣光复苏](examples/heal.json) |
+| --- | --- | --- |
+| ![雷击](examples/thunder.png) | ![双斩](examples/slash.png) | ![治疗](examples/heal.png) |
+| 符文法阵蓄力，0.96 秒落雷与暴击同步 | 青色交叉斩击叠加橙色命中火花 | 绿色法阵托起金色治疗光柱 |
+
+## 先看动画
+
+解压完整技能包，进入含 SKILL.md 的目录，在终端运行以下命令。需要 Node.js 20+ 和支持 WebGL 2 的浏览器，无需安装 npm 依赖或 Codex。
+
+    node scripts/demo.mjs
+
+打开 [本地案例页](http://127.0.0.1:8194/examples/index.html)，点击技能名切换，拖动滑块查看细节。Ctrl+C 停止服务。直接双击 HTML 无法加载模块。若页面空白，请检查浏览器硬件加速与 WebGL 2。
+
+## 用 Codex 制作
+
+将解压后的 game-vfx 文件夹放到 ~/.codex/skills/ 下，确认层级为 ~/.codex/skills/game-vfx/SKILL.md。Windows 可在资源管理器输入 %USERPROFILE%\.codex\skills。新建 Codex 对话，试试以下提示词。
+
+> $game-vfx 运行内置案例页，给我看看雷霆审判、冰刃双斩和圣光复苏。
+
+> $game-vfx 参考 examples/slash.json，把双斩改成紫色，保留橙色命中火花，在当前项目的近战命中事件播放。只在本地生成。
+
+## 直接导出到 Web 项目
+
+    node scripts/vfx.mjs search 雷电 融合
+    node scripts/vfx.mjs create examples/thunder.json ./my-spell
+
+输出目录需尚不存在。复制 my-spell 到项目中，通过 HTTP 服务打开其中的 index.html，或在浏览器 ES 模块中调用以下代码。
+
+    import { createTimeline } from './my-spell/entry.js'
+    const effect = createTimeline(document.createElement('canvas'))
+    document.body.append(effect.render(0))
+    const start = performance.now()
+    function frame(now) {
+      const t = (now - start) / 1000
+      effect.render(t)
+      if (t < effect.duration) requestAnimationFrame(frame)
+      else effect.dispose()
+    }
+    requestAnimationFrame(frame)
+
+复制配方再修改。tint 控制色调，start 控制开始秒数，scale 控制大小。改完导出到新目录。Unity、Godot 需要另行移植或烘焙。
 
 Codex 游戏特效技能。见 [中文目录](references/catalog.md) 和 [生成配方](references/runtime.md)。需 Node 20+、Git 和有仓库权限的 GitHub 登录。原始代码许可见 [LICENSE](assets/runtime/LICENSE) 和 [NOTICE](assets/runtime/NOTICE.md)。
 
-## 安装
+## 通过 Git 安装与同步
 
 在用户的 Codex skills 目录执行以下命令。已有同名目录时先保留原有内容。
 
@@ -26,3 +70,4 @@ git config --local vfx.publish true
 新增融合适配时执行 node scripts/sync.mjs begin，记下输出的临时工作树路径。只在该目录修改通用实现。完成视觉检查并审阅 diff 后执行 node scripts/sync.mjs publish "<工作树>" <特效ID>，多个 ID 以空格分开。脚本维护两份索引，执行原版抽帧、打包、融合几何与回放检查，再提交、推送和快进。测试用模拟绘图上下文，不验证实际 GPU 输出。只允许现有引擎模块、指定特效源文件和对应分类的 _lib.js。需要新增文件或其他依赖时另行审查。
 
 本地有改动、目标分支发生分歧、地址变更或测试失败时停止，不强推。失败后通过 git worktree list 查看保留的工作树。若已生成本地提交而推送失败，检查 git log 和远端状态后在新工作树重放适配，重新测试。用 git log 查看版本历史，回退用经过审核的 git revert。ZIP 缺少 Git 历史，仅支持离线模式。
+

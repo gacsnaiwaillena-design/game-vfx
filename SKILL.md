@@ -23,3 +23,4 @@ node "SKILL_DIR/scripts/vfx.mjs" create spell.json ./generated/thunder
 3. 参考 [落雷示例](references/example.json) 在目标项目写配方，根据 [参数和接入](references/runtime.md) 调整配色、形态、光照、时序、缩放与图层。使用原版模拟驱动几何。若画风差距大，修改项目内材质与几何，单纯染色不足以改变画风。只导出选中项与依赖，保留 LICENSE 和 NOTICE.md。不要在目标项目写死全局路径或依赖本地服务器。
 4. 按用户意图接入项目实际事件和渲染循环。输出为浏览器 ES 模块，非 Web 项目按目标引擎移植或烘焙透明帧，并说明交付格式。预览、验证关键帧、重复触发、透明边缘和资源释放。运行项目已有检查。说明用到的 ID、生成位置、已验证范围和剩余限制。
 
+用户要求看案例时，从技能根目录执行 node scripts/demo.mjs，打开 http://127.0.0.1:8194/examples/index.html 。参考 [案例和用法](README.md) 及 examples/ 下三个 JSON 配方。

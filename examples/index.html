@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>Game VFX · 技能演示</title>
+<style>body{margin:4vh auto;width:min(94%,900px);color:#e6efff;background:#080b15;font:16px system-ui}canvas{width:100%;background:radial-gradient(#17213a,transparent);border-radius:18px}button,a{font:inherit;background:#18223b;color:#a3ecff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}button.active{background:#a3ecff;color:#122039}nav,div{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:16px 0}input{flex:1;accent-color:#a3ecff}p{color:#aec4df}</style>
+<h1>Game VFX · 技能演示</h1><nav></nav><canvas></canvas>
+<div><button id="play">暂停</button><input type="range" min="0" step=".001" value="0"><output></output><a>查看配方</a></div>
+<p>请在仓库根目录运行 node scripts/demo.mjs 并打开终端显示的地址。</p>
+<script type="module">
+import {timeline} from '../assets/runtime/timeline.js'
+import {createFusion} from '../assets/runtime/engine/engine.js'
+const $=s=>document.querySelector(s),bar=$('input'),c=$('canvas')
+let fx,t=0,last=performance.now(),running=true
+const names={thunder:'雷霆审判',slash:'冰刃双斩',heal:'圣光复苏'}
+const presets={}
+for(const [id,title] of Object.entries(names)){
+ const recipe=await (await fetch(id+'.resolved')).json(),mods={}
+ for(const l of recipe.layers)mods[l.id]=await import('../assets/runtime/src/fx/'+l.id+'.js')
+
+ const b=document.createElement('button');b.textContent=title;$('nav').append(b)
+ b.onclick=presets[id]=()=>{
+  fx?.dispose();fx=timeline(c,recipe,mods,createFusion);t=0;bar.max=fx.duration
+  $('p').textContent=recipe.layers.map(l=>l.id).join('   +   ');$('a').href=id+'.json'
+  for(const el of $('nav').children)el.classList.toggle('active',b===el)
+  draw()
+ }
+}
+function draw(){fx.render(t);bar.value=t;$('output').value=t.toFixed(2)+' / '+fx.duration.toFixed(2)+' s'}
+function play(on){running=on;$('#play').textContent=on?'暂停':'播放'}
+$('#play').onclick=()=>play(!running)
+bar.oninput=()=>{play(false);t=+bar.value;draw()}
+presets.thunder()
+function tick(now){if(running){t=(t+Math.max(0,now-last)/1000)%fx.duration;draw()}last=now;requestAnimationFrame(tick)}
+requestAnimationFrame(tick)
+</script></html>
+
+
+
