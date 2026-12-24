@@ -22,7 +22,7 @@
 
 ## 先看动画
 
-解压完整技能包，进入含 SKILL.md 的目录，在终端运行以下命令。需要 Node.js 20+ 和支持 WebGL 2 的浏览器，无需安装 npm 依赖或 Codex。
+[直接下载完整 ZIP](https://github.com/gacsnaiwaillena-design/game-vfx/archive/refs/heads/main.zip)，无需登录或申请权限。将解压后的 game-vfx-main 改名为 game-vfx，进入含 SKILL.md 的目录，在终端运行以下命令。需要 Node.js 20+ 和支持 WebGL 2 的浏览器，无需安装 npm 依赖或 Codex。
 
     node scripts/demo.mjs
 
@@ -57,7 +57,7 @@
 
 复制配方再修改。tint 控制色调，start 控制开始秒数，scale 控制大小。改完导出到新目录。Unity、Godot 需要另行移植或烘焙。
 
-Codex 游戏特效技能。见 [中文目录](references/catalog.md) 和 [生成配方](references/runtime.md)。需 Node 20+、Git 和有仓库权限的 GitHub 登录。原始代码许可见 [LICENSE](assets/runtime/LICENSE) 和 [NOTICE](assets/runtime/NOTICE.md)。
+Codex 游戏特效技能。见 [中文目录](references/catalog.md) 和 [生成配方](references/runtime.md)。直接使用只需 Node.js 20+ 和浏览器。Git 同步另需 Git。原始代码许可见 [LICENSE](assets/runtime/LICENSE) 和 [NOTICE](assets/runtime/NOTICE.md)。
 
 ## 通过 Git 安装与同步
 
@@ -73,8 +73,12 @@ node scripts/sync.mjs test
 
 ```sh
 git config --local vfx.trustedOrigin https://github.com/gacsnaiwaillena-design/game-vfx.git
-git config --local vfx.publish true
+
 ```
+
+## 维护者发布
+
+仅有写入权限的维护者需要运行 git config --local vfx.publish true。回写内容将公开，请先审查差异，排除项目私有代码、素材和凭据。普通使用者无需开启。
 
 ## 同步
 
@@ -83,5 +87,6 @@ git config --local vfx.publish true
 新增融合适配时执行 node scripts/sync.mjs begin，记下输出的临时工作树路径。只在该目录修改通用实现。完成视觉检查并审阅 diff 后执行 node scripts/sync.mjs publish "<工作树>" <特效ID>，多个 ID 以空格分开。脚本维护两份索引，执行原版抽帧、打包、融合几何与回放检查，再提交、推送和快进。测试用模拟绘图上下文，不验证实际 GPU 输出。只允许现有引擎模块、指定特效源文件和对应分类的 _lib.js。需要新增文件或其他依赖时另行审查。
 
 本地有改动、目标分支发生分歧、地址变更或测试失败时停止，不强推。失败后通过 git worktree list 查看保留的工作树。若已生成本地提交而推送失败，检查 git log 和远端状态后在新工作树重放适配，重新测试。用 git log 查看版本历史，回退用经过审核的 git revert。ZIP 缺少 Git 历史，仅支持离线模式。
+
 
 
