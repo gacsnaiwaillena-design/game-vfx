@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PixelFX · 融合渲染审计</title>
+<style>
+*{box-sizing:border-box}body{background:#10151b;color:#ecf1f5;font:14px/1.65 system-ui,"Microsoft Yahei",sans-serif;margin:0 auto;padding:36px 4%;max-width:1360px}h1{font-size:28px;margin:12px 0}p,small{color:#aab9c6}a,b{color:#89e4c0}a{text-decoration:none}a:hover{text-decoration:underline}nav,.filters,header{display:flex;flex-wrap:wrap;gap:9px;align-items:center}header{justify-content:space-between;letter-spacing:1px}button,select,input{color:inherit;font:inherit;padding:8px 13px;background:#1b232d;border:1px solid #35404e;border-radius:7px;cursor:pointer}input{flex:1;min-width:160px;cursor:text}button[aria-pressed=true]{background:#a6f2cf;color:#11271d}nav button{flex:auto}.filters{margin:14px 0}section{position:sticky;top:0;background:#10151b;padding-top:12px;z-index:1}aside{padding:12px 0;color:#c2ceda;border-bottom:1px solid #465464}summary{cursor:pointer;display:grid;grid-template-columns:85px minmax(160px,1.4fr) 1fr 1fr 76px;gap:14px;align-items:center;padding:14px 4px}summary:hover,details[open]{background:#19232e}details{border-bottom:1px solid #2b3844}strong{color:#a0dfec}details[data-type=D] strong{color:#f1b797}details[data-type=B] strong{color:#98efb6}code{color:#b9c9db;font-size:12px;overflow-wrap:anywhere}article{padding:0 20px 20px;overflow-wrap:anywhere}summary small{display:block}footer{margin:28px 0} @media(max-width:760px){summary{grid-template-columns:65px 1fr 65px;gap:6px}summary .dim{display:none}section{position:static}nav button{padding:5px}body{padding:20px 3%}}
+</style>
+<header><b>PIXELFX　/　5294518 + 本地采集接口</b><a href="report.md">完整审计与估算依据 ↗</a></header>
+<h1>融合渲染适配清单</h1>
+<p>21 类 · 244 项 · 20,360 帧采样　｜　全库预计 263–542 人天，含共用模块。点击条目查看调用证据、依赖和改造点。</p>
+<section><nav></nav><div class="filters"><input type="search" placeholder="搜索名称、路径、函数或子特效" aria-label="搜索"><select aria-label="类别" id="cat"><option value="">全部类别</option></select><select aria-label="证据筛选" id="kind"><option value="">全部特征</option><option value="hit">已有采集回调</option><option value="none">未采到回调</option><option value="body">贴体效果</option><option value="pilot">首批 11 项</option></select><button id="clear">重置</button></div><aside></aside></section>
+<main></main><footer>工时为工程估算，每人天按 8 小时计算。单项小计不含类别共用模块和公共框架。采样命中不代表已通过美术验收。　<a href="evidence.json">原始记录 ↗</a></footer>
+<script>
+const {rows,types,group}=/*DATA*/
+const $=s=>document.querySelector(s)
+let type=''
+const fields=['input','#cat','#kind'].map(s=>$(s))
+const [query,cat,kind]=fields
+for(const [id,[name]] of Object.entries(group))cat.add(new Option(name+' · '+id,id))
+for(const [id,name] of Object.entries({'':'全部',B:types.B,F:types.F,D:types.D,P:types.P,M:types.M})){
+ const btn=document.createElement('button')
+ btn.textContent=name+' '+rows.filter(r=>!id||r.type===id).length
+ btn.dataset.id=id;btn.onclick=()=>{type=id;render()};$('nav').append(btn)
+}
+const list=a=>a.join(' · ')||'—'
+function render(){
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===type))
+ const visible=rows.filter(r=>(!type||r.type===type)&&(!cat.value||cat.value===r.cat)&&
+ (!kind.value||({hit:r.hit.length,none:!r.hit.length,body:r.body,pilot:r.type==='B'&&['melee','lightning','impacts'].includes(r.cat)})[kind.value])&&
+ [r.id,r.title,r.name,r.catName,...r.hit,...r.deps,...Object.keys(r.shared),...r.api,...r.local].join(' ').toLowerCase().includes(query.value.toLowerCase().trim()))
+ const h=[0,1].map(i=>visible.reduce((s,r)=>s+r.cost[i],0))
+ $('aside').innerHTML='<b>'+visible.length+' 项</b>　单项工时小计 '+h.join('–')+' 小时　·　其中 '+visible.filter(r=>r.hit.length).length+' 项触发采集回调'
+ $('main').innerHTML=visible.map(r=>`<details data-type="${r.type}"><summary><strong>${types[r.type]}</strong><span>${r.title}<small>${r.id}</small></span><span class="dim">${r.catName}　<code>${r.focus||r.local[0]||r.mode}</code></span><span class="dim"><small>${r.hit.length?'已触发 '+r.hit.length+' 种回调':'未采到回调'}${r.body?' · 贴体':''}</small></span><span>${r.cost.join('–')} h</span></summary>
+ <article><b>${r.name}</b>　${r.reason}<p>${group[r.cat][3]}。该类共享模块另计 ${group[r.cat][1]}–${group[r.cat][2]} 小时，只计算一次。</p>
+ ${r.deps.length?'子特效　'+list(r.deps)+'<br>':''}
+ 采集回调　<code>${list(r.hit)}</code><br>分类库函数　<code>${list(r.lib)}</code><br>本地函数　<code>${list(r.local)}</code><br>绘制调用　<code>${list(r.api)}</code>
+ <br>源码特征　${list(r.flags)}<br>原始画幅　${r.size.join(' × ')}　${r.loop?'循环':'单次'}　${r.d.toFixed(2)} 秒　·　非空帧 / 采样帧　${r.runs.map(a=>a.seed+'　'+a.visible+'/'+a.frames).join('　')}
+ <br><a href="../src/fx/${r.id}.js" target="_blank">查看源码 · ${r.lines} 行 ↗</a></article></details>`).join('')||'<p>无匹配结果，可重置筛选。</p>'
+}
+fields.forEach(e=>e.oninput=render)
+$('#clear').onclick=()=>{type='';fields.forEach(e=>e.value='');render()}
+render()
+</script></html>
